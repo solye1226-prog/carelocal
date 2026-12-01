@@ -1,0 +1,4830 @@
+{
+  "checked_at": "2026-12-01T12:00:49.653716+00:00",
+  "results": [
+    {
+      "url": "https://hospital.hbuby.com/cancers/bladder-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/breast-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/cervical-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/colorectal-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/kidney-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/liver-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/lung-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/ovarian-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/pancreatic-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/prostate-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/stomach-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cancers/thyroid-cancer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/als-specialist-nursing-hospital-pilot",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/caregiver-insurance-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/caregiver-insurance-renewal-period",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/integrated-nursing-care-cost-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/caregiver/longterm-care-welfare-equipment-limit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/cases/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/abnormal-results",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/cancer-screening",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/cervical-screening-ascus-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true,
+      "initial_observation": "Old loader was observed once during deployment; verified removed on follow-up"
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/cervical-screening-report-2027-change",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/chest-xray-abnormal-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/driving-license-renewal-health-checkup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/employment-health-checkup-substitute-notice",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/endoscopy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/fatty-liver-ultrasound-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/fecal-occult-blood-positive",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/gallbladder-polyp-ultrasound-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/gastric-intestinal-metaplasia-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-20s",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-30s",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-40s",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-50s",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-60plus",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-cholesterol-abnormal",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-confirmatory-test",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-fasting-medication",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-hematuria",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-high-blood-pressure",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-high-fasting-glucose",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-high-liver-enzymes",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-low-egfr",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-low-hemoglobin",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-proteinuria",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-result-reissue",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/health-checkup-target-2026",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/high-psa-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/kidney-cyst-ultrasound-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/mammography-abnormal-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/missed-health-checkup-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/national-biobank-noncheckup-participation",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/national-health-checkup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/osteopenia-bone-density-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/special-vs-general-occupational-checkup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/thyroid-tsh-abnormal-followup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/checkups/workplace-health-checkup-missed-penalty",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/appendicitis-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/bile-culture-vs-pathology-records",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cancer-diagnosis-benefit-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cataract-both-eyes-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cataract-day-surgery-inpatient-outpatient",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cataract-multifocal-lens-silbi",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cataract-slitlamp-records",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cataract-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/cholesteatoma-ear-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/claim-paid-no-bank-deposit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/closed-hospital-records-request",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/colonoscopy-polyp-insurance-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/contrast-adverse-reaction-relief-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/dental-crown-insurance-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/dental-extraction-implant-dates",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/dental-implant-insurance-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/discharge-day-outpatient-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/dormant-insurance-payment-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/downstairs-water-leak-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/driver-injury-14",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/duplicate-insurance-claim-receipt",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/english-operative-record-insurance-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/entry-departure-certificate-silbi-submission",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/epost-silbi-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/family-liability-water-leak-deductible",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/family-proxy-insurance-claim-form",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/gallbladder-pathology-request",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/gallbladder-polyp-surgery-insurance-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/gallstone-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/hemorrhoid-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/hidden-insurance-vs-unclaimed-medical-bills",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/home-fire-insurance-water-leak",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/hospital-receipt-reissue",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/hospitalization-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/hydrocele-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/inguinal-hernia-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-beneficiary-bank-account-mismatch",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-appeal",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-bank-account-change",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-denial-reasons",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-form-writing",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-limitation",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-method",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-missing-visit-date",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-original-documents-request",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-payment-delay",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-payout-period",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-period",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-process",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-claim-supplement-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/insurance-payment-statement-certificate",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/iol-implant-card-lost-records",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/knee-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/leqembi-mri-different-hospitals",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/leqembi-repeat-claim-ledger",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/mammotome-claim-denied",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/mammotome-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/medical-certificate-online-first-issue",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/medical-expense-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/medical-records-proxy-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/minor-child-insurance-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/multiple-polyps-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/operative-record-retention-period",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/operative-record-upload-missing-pages",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/overseas-hospital-bill-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/overseas-hospital-card-slip-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/overseas-medical-note-diagnosis-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/overseas-pharmacy-prescription-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/page/2/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/page/3/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/past-surgery-history-lookup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/polyp-pathology-diagnosis-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/polyp-removal-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/polyp-removal-surgery-benefit-tier",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/primary-secondary-diagnosis-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/salivary-stone-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/same-day-multiple-departments-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/same-tooth-repeat-dental-treatment-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/screening-polyp-removal-silbi",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/silbi-fixed-surgery-same-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/sinus-endoscopic-surgery-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/spouse-card-medical-bill-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-certificate-missing-diagnosis",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-certificate-unavailable",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-claim-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-first-diagnosis-later-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-record-additional-request",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/surgery-record-certificate-mismatch",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/traffic-accident-outpatient-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/urinary-stone-treatment-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/uterine-fibroid-surgery-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/claims/varicose-insurance-low-payout-denied",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/brain-heart-major-treatment-vs-diagnosis",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/cdr-gds-dementia-scale-difference",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/cerebrovascular-benefit-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/cerebrovascular-living-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/dementia-diagnosis-benefit-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/integrated-cancer-metastasis-vs-rediagnosis",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/reproductive-cancer-radiation-rider-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/three-disease-outpatient-daily-hospital-tier",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/diagnosis-benefit/thyroid-cancer-benefit-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/alzheimer-injection-therapy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/amc-external-image-cd-registration",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/amc-home-nursing-service-area",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/amc-noncovered-price-material-drug",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/cancer-treatment-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/caregiver-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/cgm-clarity-report-clinic-sharing",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/cgm-fingerstick-reading-mismatch-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/contrast-reaction-drug-safety-card",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/covid-vaccine-2026-high-risk-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/ct-mri-image-cd-transfer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/designated-blood-donation-recipient-number",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/dexcom-g7-airport-security-travel-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/dexcom-g7-sensor-failure-replacement-evidence",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/dexcom-g7-smartphone-change-pairing-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/dispensed-prescription-medicine-return-refund",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/dur-duplicate-prescription-warning-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/flu-vaccination-2026",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/glp1-pregnancy-planning-official-guide",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/heavy-ion-therapy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/hira-medication-history-before-admission",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/home-nursing-before-discharge",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/hospice-provider-type-cost-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/inpatient-personal-medicine-handover",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/iol-mri-device-information-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/longtermcare-home-nursing-hospitalization-pause",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/longtermcare-home-nursing-order-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/longtermcare-home-nursing-provider-change",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/longtermcare-home-nursing-provider-search",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/longtermcare-home-nursing-service-record-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/lost-prescription-reissue-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/medical-dispute-counselling-records",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/medical-information-exchange-consent-transfer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/medicine-driving-warning-label-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/medicine-recall-lot-number-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/mobile-health-insurance-id-error",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/moonlight-childrens-hospital-night-search",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/mri-cgm-insulin-pump-preparation",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/mri-transdermal-patch-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/my-health-record-missing-hospital-data",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/night-hospital-checklist",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/nursing-hospital-referral-prescription-medicine",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/parent-prescription-proxy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/pathology-slide-loan-return",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/patient-drug-adverse-event-report",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/personal-medical-narcotics-history-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/pharmacy-dispensing-record-copy-request",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/pharmacy-substitution-dispensed-medicine-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/postdischarge-home-rehabilitation-consultation",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/private-ambulance-quality-pilot-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/proton-therapy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/psychiatry-first-visit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/recovery-rehabilitation-designation-transfer-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/rehab-inpatient-other-hospital-referral",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/robotic-surgery",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/severance-first-reservation-referral-upload",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/severance-healthcheck-national-screening",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/severance-record-copy-proxy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/single-use-eye-drops-opened-disposal-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/smc-first-visit-quick-reservation",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/smc-medical-certificate-first-reissue",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/smc-receipt-itemized-bill-download",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-admission-room-assignment",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-advance-directive-counselling",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-day-surgery-call-guardian",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-discharge-payment-medicine",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-emergency-discharge-next-visit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-first-visit-referral",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-hipass-card-exclusions",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-integrated-nursing-ward-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-parking-admission-discharge",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-sign-language-interpreter-reservation",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snubh-visiting-ward-guardian",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snuh-appointment-cancel-test-prepaid",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snuh-cancer-information-education-center",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snuh-external-image-cd-usb",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/snuh-surgery-record-certificate",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/sunday-hospital-checklist",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/tablet-splitting-warning-product-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/targeted-immunotherapy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/telemedicine-first-visit-proposed-rules",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/temporary-wheelchair-free-rental",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/tertiary-hospital-referral-checkup",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/unlabelled-pill-identification-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/guides/unused-prescription-medicine-disposal",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/hospitals/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/hospitals/seoul/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/hospitals/seoul/psychiatry-sunday",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/hospitals/seoul/sunday",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/insurance-companies/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/legal/about",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/legal/contact",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/legal/disclaimer",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/legal/privacy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/abdominal-ultrasound-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/abr-hearing-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/age13-composite-resin-coverage-update",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/anal-surgery-outpatient-dressing-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/audiometry-test-vs-hearing-aid",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/breast-ultrasound-silbi-purpose",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cancelled-surgery-test-anesthesia-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cartistem-medical-necessity-supplement",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cartistem-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cataract-preoperative-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cervical-biopsy-pathology-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/checkup-followup-test-insurance",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/claim-photo-upload-error",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/comprehensive-psychological-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/corrected-hospital-bill-insurance-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/covered-vs-noncovered-medical-costs",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cpap-rental-private-insurance-costs",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/ct-scan-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/current-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/cystoscopy-exam-biopsy-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/deceased-parent-unclaimed-medical-bills",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/deductible-vs-copayment",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/dementia-designated-proxy-claimant",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/dental-covered-medical-expense-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/emergency-room-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/emg-nerve-conduction-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/flu-test-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/foreign-resident-name-id-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/gastroscopy-biopsy-pathology-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/generation-comparison",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/group-silbi-after-resignation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/group-to-personal-silbi-conversion-retirement",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/h-pylori-eradication-pharmacy-test",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/heart-echo-exam-purpose",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/hemorrhoid-surgery-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/holter-ambulatory-ecg-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/hometax-silson-payment-record-mismatch",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/hospital-bill-correction-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/hospital-interim-bill-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/hospital-receipt-vs-payment-certificate",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/impedance-tympanometry-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/independent-loss-adjuster-appointment-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/infertility-test-treatment-support-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/jaw-joint-treatment-splint-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/knee-surgery-rehabilitation-hospital-transfer-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/korean-medicine-covered-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/korean-medicine-western-collaborative-bill",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/leqembi-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/mammotome-day-admission",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/mammotome-low-payout",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/mammotome-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/manual-therapy-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/mast-allergy-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/medical-aid-recipient-silbi-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/medical-certificate-fee-insurance",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/mri-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/multiple-silbi-insurers-document-forwarding",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/neuropsychological-snsb-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/nhis-ineligible-medical-cost-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/noncovered-itemized-bill-silbi-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/osteoporosis-injection-drug-bill",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/outpatient-prescription-diagnosis-code",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/overseas-stay-premium-refund-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/personal-silbi-resume-after-group-end",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/pharmacy-prescription-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/post-travel-domestic-followup-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/predeparture-overseas-premium-suspension",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/prostate-mri-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/prostate-ultrasound-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/psychiatry-covered-silbi-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/pulmonary-function-test-purpose",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/renamed-person-silbi-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/root-canal-crown-same-tooth-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/sedation-mri-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/septoplasty-with-rhinoplasty-silbi",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/silbi-medical-advice-consent",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/silson24-hospital-not-found",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/silson24-naver-toss-in-app-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/silson24-parent-third-party-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/silson24-transfer-failure",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/simplified-silbi-prescription-exclusion",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/single-room-charge-difference",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/sleep-study-cost-insurance",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/terminated-policy-past-treatment-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/thyroid-nodule-rfa-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/thyroid-ultrasound-test-vs-rfa",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/treatment-material-cost-silbi",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/treatment-purpose-vs-cosmetic-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/urodynamic-study-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/uroflowmetry-residual-urine-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/uterine-fibroid-hifu-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/varicose-compression-stocking-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/varicose-laser-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/varicose-radiofrequency-insurance",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/varicose-vein-silbi-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/varicose-venaseal-clarivein-silbi",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/vestibular-function-test-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/vitamin-infusion-drug-purpose",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/wart-cryotherapy-policy-exclusions",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/workers-compensation-silbi-balance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/silbi/yearend-medical-tax-insurance-reimbursement",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/actual-vs-fixed-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/auto-liability-one-vs-two",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/dental-insurance-waiting-reduction",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/disclosure-vs-notification-duty",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/duplicate-vs-coinsurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/full-partial-over-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/indemnity-proportional-compensation",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/insurable-value-vs-insured-amount",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/main-contract-vs-rider",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/page/2/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/personal-injury-vs-auto-injury",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/policy-amendment-renewal-reentry-conversion",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/policyholder-insured-beneficiary",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/premium-benefit-surrender-value",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/reinstatement-renewal-reenrollment",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/renewable-vs-nonrenewable",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/termination-invalidity-cancellation-withdrawal",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/third-sector-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/standards/waiting-reduction-exclusion",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/116-disease-vs-tier-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/achilles-rupture-repair-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/acl-reconstruction",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/adenomyosis-hysterectomy-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/anal-abscess-drainage-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/anal-fissure-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/anal-fistula-seton-staged-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/anal-fistula-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/appendectomy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/baker-cyst-operation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/benign-thyroid-nodule-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/biliary-stent-removal-replacement-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/bph-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/breast-duct-excision-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/breast-fibroadenoma-excision-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/calcific-tendinitis-deposit-removal-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/carpal-tunnel-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cartistem-concurrent-procedure-records",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cartistem-high-tibial-osteotomy-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cataract-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cervical-disc-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/clavicle-fracture-fixation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cochlear-implant-surgery-cost-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/cubital-tunnel-ulnar-nerve-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/de-quervain-release-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/diabetic-retinopathy-vitrectomy-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/disease-vs-type-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/distal-radius-fracture-fixation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/diverticulitis-colectomy-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/dupuytren-fasciectomy-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/empyema-pleural-decortication-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/endometrial-polyp-hysteroscopy-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/endometriosis-laparoscopy-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/epidermal-cyst-drainage-vs-excision",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ercp",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/femoral-head-osteonecrosis-core-decompression-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/fibroid",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/fracture-hardware-removal-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/frenotomy-child-insurance-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/frozen-shoulder-capsular-release-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/gallbladder-ercp-combined-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/gallbladder-laparoscopy-open-conversion-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/gallbladder-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ganglion-aspiration-excision-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/gastric-adenoma-esd-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/glaucoma-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hallux-valgus-osteotomy-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hemorrhoid-fistula-same-day-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hemorrhoid-ligation-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hemorrhoid-pph-stapled-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hemorrhoid-repeat-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hemorrhoid-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hidradenitis-suppurativa-excision-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hip-arthroplasty-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/hyperhidrosis-sympathetic-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ingrown-toenail-operation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/inguinal-hernia-surgery-code",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/injury-surgery-classification",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/iol-dislocation-reoperation-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/knee-replacement",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/lipoma-excision-operation-record",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/lumbar-disc",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/mammotome-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/meniscus-repair-vs-meniscectomy-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/osteomyelitis-debridement-sequestrectomy-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/otosclerosis-stapes-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ovarian-cyst-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/percutaneous-kidney-stone-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/pilonidal-disease-operation-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/plantar-fasciitis-release-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/pneumothorax-chest-tube-vats-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/preauricular-fistula-excision-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/proximal-humerus-fracture-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ptbd-biliary-drainage-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/pterygium-excision-graft-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ptosis-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/repeated-ercp-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/retinal-detachment-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/rotator-cuff",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/same-surgery-different-policy-tiers",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/scaphoid-nonunion-bone-graft-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/second-tier-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/secondary-cataract-laser-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/septic-arthritis-lavage-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/shoulder-dislocation-bankart-repair-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/sleep-apnea-throat-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/spinal-stenosis-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/splenectomy-injury-disease-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/stye-chalazion-incision-claim-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/subtotal-cholecystectomy-insurance-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/surgery-benefit-amount-review",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/surgery-classification",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/surgery-code-insurance-guide",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/surgery-name-mismatch",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/tear-duct-dcr-insurance-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/tfcc-repair-debridement-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/third-tier-surgery-classification",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/thyroid-nodule-rfa-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/thyroid-surgery-benefit",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/tonsil-adenoid-same-day-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/tonsillectomy-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/trigger-finger-release-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/tympanoplasty-ear-surgery-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/type-surgery-benefit-claim",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/ureteroscopy",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/varicocele-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/vertebral-compression-fracture-vertebroplasty-claim",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/vocal-polyp-surgery-benefit",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/surgery-benefit/wound-suture-specific-rider",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/cancer-special-copayment-registration",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/cartistem-stem-cell-knee-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/catastrophic-medical-expense-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/closed-hospital-consumer-relief-eligibility",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/closed-hospital-prepaid-card-installment",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/continuous-glucose-monitor-device-sensor-support",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/cpap-insurance-registration-adherence",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/dementia-test-cost-support-referral",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/dental-implant-health-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/denture-insurance-registration-cost",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/diabetes-consumables-reimbursement-documents",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/glycogen-storage-glucose-supplies-support",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hearing-aid-subsidy-before-purchase",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/home-oxygen-rental-reimbursement",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-card-cancellation-refund-status-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-refund-cash-receipt-cancellation-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-refund-consumer-dispute-mediation",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-refund-consumer-relief-proxy-documents",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-refund-mediation-nonperformance-records",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/hospital-refund-notice-delivery-records",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/jascayd-nerandomilast-cost-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/leqembi-cost-insurance",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/livdelzi-approval-coverage-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/longtermcare-copay-reduction-status-check",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/nhis-copayment-refund-notice",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/noncovered-cost-price-comparison",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/noncovered-cost-review-request",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/out-of-pocket-cap-refund",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/padcev-keytruda-combination-coverage",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/peritoneal-dialysis-supplies-reimbursement",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/powered-wheelchair-insurance-preapproval",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/qinlock-ripretinib-coverage-check",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/rare-disease-copayment-december-2026",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/rare-disease-reregistration-evidence",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/retevmo-ret-test-coverage",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/scaling-health-insurance-2026",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/senior-eye-surgery-cost-aid-application",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/senior-knee-surgery-aid-before-operation",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/surgery-deposit-cancellation-refund-records",
+      "status": 200,
+      "expected_units": 1,
+      "units": 1,
+      "direct_ad_loader": false,
+      "guarded_loader": true,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/urinary-catheter-reimbursement-update",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/treatment-costs/vyloy-health-insurance-eligibility",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/underwriting/",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    },
+    {
+      "url": "https://hospital.hbuby.com/underwriting/simplified-health-insurance-cancer-brain",
+      "status": 200,
+      "expected_units": 0,
+      "units": 0,
+      "direct_ad_loader": false,
+      "guarded_loader": false,
+      "passed": true
+    }
+  ]
+}
