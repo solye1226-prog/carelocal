@@ -1,0 +1,2682 @@
+[
+  {
+    "file": "cancers/bladder-cancer.html",
+    "prose_chars": 341,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/breast-cancer.html",
+    "prose_chars": 430,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/cervical-cancer.html",
+    "prose_chars": 352,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/colorectal-cancer.html",
+    "prose_chars": 373,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/index.html",
+    "prose_chars": 741,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/kidney-cancer.html",
+    "prose_chars": 339,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/liver-cancer.html",
+    "prose_chars": 367,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/lung-cancer.html",
+    "prose_chars": 472,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/ovarian-cancer.html",
+    "prose_chars": 324,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/pancreatic-cancer.html",
+    "prose_chars": 347,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/prostate-cancer.html",
+    "prose_chars": 524,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/stomach-cancer.html",
+    "prose_chars": 395,
+    "manual_units": 0
+  },
+  {
+    "file": "cancers/thyroid-cancer.html",
+    "prose_chars": 349,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/als-specialist-nursing-hospital-pilot.html",
+    "prose_chars": 1262,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/caregiver-insurance-claim-documents.html",
+    "prose_chars": 1253,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/caregiver-insurance-renewal-period.html",
+    "prose_chars": 1048,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/index.html",
+    "prose_chars": 465,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/integrated-nursing-care-cost-check.html",
+    "prose_chars": 1102,
+    "manual_units": 0
+  },
+  {
+    "file": "caregiver/longterm-care-welfare-equipment-limit.html",
+    "prose_chars": 1020,
+    "manual_units": 0
+  },
+  {
+    "file": "cases/index.html",
+    "prose_chars": 266,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/abnormal-results.html",
+    "prose_chars": 677,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/cancer-screening.html",
+    "prose_chars": 610,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/cervical-screening-ascus-followup.html",
+    "prose_chars": 917,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/cervical-screening-report-2027-change.html",
+    "prose_chars": 1359,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/chest-xray-abnormal-followup.html",
+    "prose_chars": 952,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/driving-license-renewal-health-checkup.html",
+    "prose_chars": 1228,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/employment-health-checkup-substitute-notice.html",
+    "prose_chars": 1190,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/endoscopy.html",
+    "prose_chars": 757,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/fatty-liver-ultrasound-followup.html",
+    "prose_chars": 747,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/fecal-occult-blood-positive.html",
+    "prose_chars": 852,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/gallbladder-polyp-ultrasound-followup.html",
+    "prose_chars": 777,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/gastric-intestinal-metaplasia-followup.html",
+    "prose_chars": 720,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-20s.html",
+    "prose_chars": 1866,
+    "manual_units": 1
+  },
+  {
+    "file": "checkups/health-checkup-30s.html",
+    "prose_chars": 1691,
+    "manual_units": 1
+  },
+  {
+    "file": "checkups/health-checkup-40s.html",
+    "prose_chars": 2175,
+    "manual_units": 1
+  },
+  {
+    "file": "checkups/health-checkup-50s.html",
+    "prose_chars": 1930,
+    "manual_units": 1
+  },
+  {
+    "file": "checkups/health-checkup-60plus.html",
+    "prose_chars": 1454,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-cholesterol-abnormal.html",
+    "prose_chars": 884,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-confirmatory-test.html",
+    "prose_chars": 1422,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-fasting-medication.html",
+    "prose_chars": 1642,
+    "manual_units": 1
+  },
+  {
+    "file": "checkups/health-checkup-hematuria.html",
+    "prose_chars": 970,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-high-blood-pressure.html",
+    "prose_chars": 1040,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-high-fasting-glucose.html",
+    "prose_chars": 982,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-high-liver-enzymes.html",
+    "prose_chars": 885,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-low-egfr.html",
+    "prose_chars": 811,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-low-hemoglobin.html",
+    "prose_chars": 781,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-proteinuria.html",
+    "prose_chars": 789,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-result-reissue.html",
+    "prose_chars": 903,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/health-checkup-target-2026.html",
+    "prose_chars": 1405,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/high-psa-followup.html",
+    "prose_chars": 719,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/index.html",
+    "prose_chars": 2176,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/kidney-cyst-ultrasound-followup.html",
+    "prose_chars": 777,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/mammography-abnormal-followup.html",
+    "prose_chars": 1033,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/missed-health-checkup-application.html",
+    "prose_chars": 1462,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/national-biobank-noncheckup-participation.html",
+    "prose_chars": 1269,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/national-health-checkup.html",
+    "prose_chars": 1333,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/osteopenia-bone-density-followup.html",
+    "prose_chars": 930,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/special-vs-general-occupational-checkup.html",
+    "prose_chars": 1050,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/thyroid-tsh-abnormal-followup.html",
+    "prose_chars": 732,
+    "manual_units": 0
+  },
+  {
+    "file": "checkups/workplace-health-checkup-missed-penalty.html",
+    "prose_chars": 1229,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/appendicitis-surgery-claim-documents.html",
+    "prose_chars": 1835,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/bile-culture-vs-pathology-records.html",
+    "prose_chars": 1583,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/cancer-diagnosis-benefit-documents.html",
+    "prose_chars": 2349,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/cataract-both-eyes-surgery-benefit.html",
+    "prose_chars": 1861,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/cataract-day-surgery-inpatient-outpatient.html",
+    "prose_chars": 2097,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/cataract-multifocal-lens-silbi.html",
+    "prose_chars": 1785,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/cataract-slitlamp-records.html",
+    "prose_chars": 1294,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/cataract-surgery-claim-documents.html",
+    "prose_chars": 1639,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/cholesteatoma-ear-surgery-claim-documents.html",
+    "prose_chars": 1074,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/claim-paid-no-bank-deposit.html",
+    "prose_chars": 1157,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/closed-hospital-records-request.html",
+    "prose_chars": 1470,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/colonoscopy-polyp-insurance-claim.html",
+    "prose_chars": 2109,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/contrast-adverse-reaction-relief-documents.html",
+    "prose_chars": 1791,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/dental-crown-insurance-claim-documents.html",
+    "prose_chars": 1091,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/dental-extraction-implant-dates.html",
+    "prose_chars": 654,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/dental-implant-insurance-claim-documents.html",
+    "prose_chars": 654,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/discharge-day-outpatient-silbi.html",
+    "prose_chars": 1131,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/dormant-insurance-payment-application.html",
+    "prose_chars": 1345,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/downstairs-water-leak-insurance.html",
+    "prose_chars": 1184,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/driver-injury-14.html",
+    "prose_chars": 2801,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/duplicate-insurance-claim-receipt.html",
+    "prose_chars": 1168,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/english-operative-record-insurance-check.html",
+    "prose_chars": 850,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/entry-departure-certificate-silbi-submission.html",
+    "prose_chars": 1290,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/epost-silbi-claim-documents.html",
+    "prose_chars": 1280,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/family-liability-water-leak-deductible.html",
+    "prose_chars": 291,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/family-proxy-insurance-claim-form.html",
+    "prose_chars": 654,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/gallbladder-pathology-request.html",
+    "prose_chars": 762,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/gallbladder-polyp-surgery-insurance-documents.html",
+    "prose_chars": 852,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/gallstone-surgery-claim-documents.html",
+    "prose_chars": 2331,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/hemorrhoid-surgery-claim-documents.html",
+    "prose_chars": 1816,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/hidden-insurance-vs-unclaimed-medical-bills.html",
+    "prose_chars": 1608,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/home-fire-insurance-water-leak.html",
+    "prose_chars": 1291,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/hospital-receipt-reissue.html",
+    "prose_chars": 1243,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/hospitalization-claim-documents.html",
+    "prose_chars": 1726,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/hydrocele-surgery-claim-documents.html",
+    "prose_chars": 1142,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/index.html",
+    "prose_chars": 3445,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/inguinal-hernia-surgery-claim-documents.html",
+    "prose_chars": 1675,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-beneficiary-bank-account-mismatch.html",
+    "prose_chars": 710,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-appeal.html",
+    "prose_chars": 1869,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-bank-account-change.html",
+    "prose_chars": 654,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-denial-reasons.html",
+    "prose_chars": 1215,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-documents.html",
+    "prose_chars": 1789,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-form-writing.html",
+    "prose_chars": 1307,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-limitation.html",
+    "prose_chars": 2014,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-method.html",
+    "prose_chars": 2707,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-missing-visit-date.html",
+    "prose_chars": 1142,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-original-documents-request.html",
+    "prose_chars": 631,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/insurance-claim-payment-delay.html",
+    "prose_chars": 3387,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-payout-period.html",
+    "prose_chars": 1949,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-period.html",
+    "prose_chars": 1927,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-process.html",
+    "prose_chars": 2611,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-claim-supplement-documents.html",
+    "prose_chars": 1627,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/insurance-payment-statement-certificate.html",
+    "prose_chars": 1473,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/iol-implant-card-lost-records.html",
+    "prose_chars": 1410,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/knee-surgery-claim-documents.html",
+    "prose_chars": 1347,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/leqembi-mri-different-hospitals.html",
+    "prose_chars": 1196,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/leqembi-repeat-claim-ledger.html",
+    "prose_chars": 1265,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/mammotome-claim-denied.html",
+    "prose_chars": 1496,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/mammotome-claim-documents.html",
+    "prose_chars": 1468,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/medical-certificate-online-first-issue.html",
+    "prose_chars": 1064,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/medical-expense-claim-documents.html",
+    "prose_chars": 2400,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/medical-records-proxy-documents.html",
+    "prose_chars": 1610,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/minor-child-insurance-claim-documents.html",
+    "prose_chars": 735,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/multiple-polyps-surgery-benefit.html",
+    "prose_chars": 1857,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/operative-record-retention-period.html",
+    "prose_chars": 1220,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/operative-record-upload-missing-pages.html",
+    "prose_chars": 1130,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/overseas-hospital-bill-documents.html",
+    "prose_chars": 1244,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/overseas-hospital-card-slip-insurance.html",
+    "prose_chars": 692,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/overseas-medical-note-diagnosis-claim.html",
+    "prose_chars": 710,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/overseas-pharmacy-prescription-claim.html",
+    "prose_chars": 654,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/page/2/index.html",
+    "prose_chars": 641,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/page/3/index.html",
+    "prose_chars": 456,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/past-surgery-history-lookup.html",
+    "prose_chars": 1262,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/polyp-pathology-diagnosis-benefit.html",
+    "prose_chars": 1715,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/polyp-removal-claim-documents.html",
+    "prose_chars": 2291,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/polyp-removal-surgery-benefit-tier.html",
+    "prose_chars": 2002,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/primary-secondary-diagnosis-surgery-claim.html",
+    "prose_chars": 1255,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/salivary-stone-surgery-claim-documents.html",
+    "prose_chars": 1109,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/same-day-multiple-departments-silbi.html",
+    "prose_chars": 1110,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/same-tooth-repeat-dental-treatment-claim.html",
+    "prose_chars": 640,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/screening-polyp-removal-silbi.html",
+    "prose_chars": 1812,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/silbi-fixed-surgery-same-claim.html",
+    "prose_chars": 665,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/sinus-endoscopic-surgery-documents.html",
+    "prose_chars": 1165,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/spouse-card-medical-bill-silbi.html",
+    "prose_chars": 1137,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/surgery-certificate-missing-diagnosis.html",
+    "prose_chars": 658,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/surgery-certificate-unavailable.html",
+    "prose_chars": 684,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/surgery-claim-documents.html",
+    "prose_chars": 2477,
+    "manual_units": 1
+  },
+  {
+    "file": "claims/surgery-first-diagnosis-later-claim.html",
+    "prose_chars": 1094,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/surgery-record-additional-request.html",
+    "prose_chars": 628,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/surgery-record-certificate-mismatch.html",
+    "prose_chars": 804,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/traffic-accident-outpatient-silbi-claim.html",
+    "prose_chars": 1167,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/urinary-stone-treatment-claim-documents.html",
+    "prose_chars": 1343,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/uterine-fibroid-surgery-claim-documents.html",
+    "prose_chars": 1371,
+    "manual_units": 0
+  },
+  {
+    "file": "claims/varicose-insurance-low-payout-denied.html",
+    "prose_chars": 1662,
+    "manual_units": 1
+  },
+  {
+    "file": "diagnosis-benefit/brain-heart-major-treatment-vs-diagnosis.html",
+    "prose_chars": 1424,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/cdr-gds-dementia-scale-difference.html",
+    "prose_chars": 1057,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/cerebrovascular-benefit-claim-documents.html",
+    "prose_chars": 1151,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/cerebrovascular-living-cost.html",
+    "prose_chars": 1102,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/dementia-diagnosis-benefit-documents.html",
+    "prose_chars": 1071,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/index.html",
+    "prose_chars": 676,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/integrated-cancer-metastasis-vs-rediagnosis.html",
+    "prose_chars": 1427,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/reproductive-cancer-radiation-rider-check.html",
+    "prose_chars": 1431,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/three-disease-outpatient-daily-hospital-tier.html",
+    "prose_chars": 1487,
+    "manual_units": 0
+  },
+  {
+    "file": "diagnosis-benefit/thyroid-cancer-benefit-claim.html",
+    "prose_chars": 1165,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/alzheimer-injection-therapy.html",
+    "prose_chars": 1176,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/amc-external-image-cd-registration.html",
+    "prose_chars": 1292,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/amc-home-nursing-service-area.html",
+    "prose_chars": 1492,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/amc-noncovered-price-material-drug.html",
+    "prose_chars": 1431,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/cancer-treatment-cost.html",
+    "prose_chars": 278,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/caregiver-application.html",
+    "prose_chars": 295,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/cgm-clarity-report-clinic-sharing.html",
+    "prose_chars": 1732,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/cgm-fingerstick-reading-mismatch-check.html",
+    "prose_chars": 1968,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/contrast-reaction-drug-safety-card.html",
+    "prose_chars": 1729,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/covid-vaccine-2026-high-risk-documents.html",
+    "prose_chars": 1256,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/ct-mri-image-cd-transfer.html",
+    "prose_chars": 1130,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/designated-blood-donation-recipient-number.html",
+    "prose_chars": 1439,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/dexcom-g7-airport-security-travel-check.html",
+    "prose_chars": 1336,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/dexcom-g7-sensor-failure-replacement-evidence.html",
+    "prose_chars": 1729,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/dexcom-g7-smartphone-change-pairing-check.html",
+    "prose_chars": 1868,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/dispensed-prescription-medicine-return-refund.html",
+    "prose_chars": 1728,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/dur-duplicate-prescription-warning-check.html",
+    "prose_chars": 1722,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/flu-vaccination-2026.html",
+    "prose_chars": 872,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/glp1-pregnancy-planning-official-guide.html",
+    "prose_chars": 1254,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/heavy-ion-therapy.html",
+    "prose_chars": 898,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/hira-medication-history-before-admission.html",
+    "prose_chars": 2379,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/home-nursing-before-discharge.html",
+    "prose_chars": 1518,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/hospice-provider-type-cost-check.html",
+    "prose_chars": 1589,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/index.html",
+    "prose_chars": 5991,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/inpatient-personal-medicine-handover.html",
+    "prose_chars": 1543,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/iol-mri-device-information-check.html",
+    "prose_chars": 1917,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-hospitalization-pause.html",
+    "prose_chars": 1392,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-order-documents.html",
+    "prose_chars": 2366,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-provider-change.html",
+    "prose_chars": 1769,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-provider-search.html",
+    "prose_chars": 1922,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-service-record-check.html",
+    "prose_chars": 1661,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/lost-prescription-reissue-cost.html",
+    "prose_chars": 1045,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/medical-dispute-counselling-records.html",
+    "prose_chars": 1680,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/medical-information-exchange-consent-transfer.html",
+    "prose_chars": 1539,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/medicine-driving-warning-label-check.html",
+    "prose_chars": 1884,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/medicine-recall-lot-number-check.html",
+    "prose_chars": 1728,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/mobile-health-insurance-id-error.html",
+    "prose_chars": 1540,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/moonlight-childrens-hospital-night-search.html",
+    "prose_chars": 1469,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/mri-cgm-insulin-pump-preparation.html",
+    "prose_chars": 1986,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/mri-transdermal-patch-check.html",
+    "prose_chars": 1682,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/my-health-record-missing-hospital-data.html",
+    "prose_chars": 1433,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/night-hospital-checklist.html",
+    "prose_chars": 145,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/nursing-hospital-referral-prescription-medicine.html",
+    "prose_chars": 1562,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/parent-prescription-proxy.html",
+    "prose_chars": 1417,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/pathology-slide-loan-return.html",
+    "prose_chars": 1179,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/patient-drug-adverse-event-report.html",
+    "prose_chars": 1997,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/personal-medical-narcotics-history-check.html",
+    "prose_chars": 1430,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/pharmacy-dispensing-record-copy-request.html",
+    "prose_chars": 1676,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/pharmacy-substitution-dispensed-medicine-check.html",
+    "prose_chars": 2118,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/postdischarge-home-rehabilitation-consultation.html",
+    "prose_chars": 1753,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/private-ambulance-quality-pilot-check.html",
+    "prose_chars": 1250,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/proton-therapy.html",
+    "prose_chars": 503,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/psychiatry-first-visit.html",
+    "prose_chars": 63,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/recovery-rehabilitation-designation-transfer-check.html",
+    "prose_chars": 1392,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/rehab-inpatient-other-hospital-referral.html",
+    "prose_chars": 1617,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/robotic-surgery.html",
+    "prose_chars": 771,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/severance-first-reservation-referral-upload.html",
+    "prose_chars": 1184,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/severance-healthcheck-national-screening.html",
+    "prose_chars": 1156,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/severance-record-copy-proxy.html",
+    "prose_chars": 1239,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/single-use-eye-drops-opened-disposal-check.html",
+    "prose_chars": 1397,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/smc-first-visit-quick-reservation.html",
+    "prose_chars": 1394,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/smc-medical-certificate-first-reissue.html",
+    "prose_chars": 1225,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/smc-receipt-itemized-bill-download.html",
+    "prose_chars": 1151,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-admission-room-assignment.html",
+    "prose_chars": 1119,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-advance-directive-counselling.html",
+    "prose_chars": 1496,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-day-surgery-call-guardian.html",
+    "prose_chars": 1429,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-discharge-payment-medicine.html",
+    "prose_chars": 1446,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-emergency-discharge-next-visit.html",
+    "prose_chars": 1446,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-first-visit-referral.html",
+    "prose_chars": 1164,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-hipass-card-exclusions.html",
+    "prose_chars": 1434,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-integrated-nursing-ward-application.html",
+    "prose_chars": 1459,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-parking-admission-discharge.html",
+    "prose_chars": 1161,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-sign-language-interpreter-reservation.html",
+    "prose_chars": 1428,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snubh-visiting-ward-guardian.html",
+    "prose_chars": 1395,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snuh-appointment-cancel-test-prepaid.html",
+    "prose_chars": 1428,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snuh-cancer-information-education-center.html",
+    "prose_chars": 1433,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snuh-external-image-cd-usb.html",
+    "prose_chars": 1528,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/snuh-surgery-record-certificate.html",
+    "prose_chars": 1268,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/sunday-hospital-checklist.html",
+    "prose_chars": 66,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/tablet-splitting-warning-product-check.html",
+    "prose_chars": 1609,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/targeted-immunotherapy.html",
+    "prose_chars": 519,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/telemedicine-first-visit-proposed-rules.html",
+    "prose_chars": 1174,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/temporary-wheelchair-free-rental.html",
+    "prose_chars": 1296,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/tertiary-hospital-referral-checkup.html",
+    "prose_chars": 1544,
+    "manual_units": 0
+  },
+  {
+    "file": "guides/unlabelled-pill-identification-check.html",
+    "prose_chars": 1978,
+    "manual_units": 1
+  },
+  {
+    "file": "guides/unused-prescription-medicine-disposal.html",
+    "prose_chars": 2051,
+    "manual_units": 1
+  },
+  {
+    "file": "hospitals/index.html",
+    "prose_chars": 469,
+    "manual_units": 0
+  },
+  {
+    "file": "hospitals/seoul/index.html",
+    "prose_chars": 506,
+    "manual_units": 0
+  },
+  {
+    "file": "hospitals/seoul/psychiatry-sunday.html",
+    "prose_chars": 200,
+    "manual_units": 0
+  },
+  {
+    "file": "hospitals/seoul/sunday.html",
+    "prose_chars": 542,
+    "manual_units": 0
+  },
+  {
+    "file": "index.html",
+    "prose_chars": 302,
+    "manual_units": 0
+  },
+  {
+    "file": "insurance-companies/index.html",
+    "prose_chars": 1122,
+    "manual_units": 0
+  },
+  {
+    "file": "legal/about.html",
+    "prose_chars": 679,
+    "manual_units": 0
+  },
+  {
+    "file": "legal/contact.html",
+    "prose_chars": 585,
+    "manual_units": 0
+  },
+  {
+    "file": "legal/disclaimer.html",
+    "prose_chars": 213,
+    "manual_units": 0
+  },
+  {
+    "file": "legal/privacy.html",
+    "prose_chars": 299,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/abdominal-ultrasound-cost-claim.html",
+    "prose_chars": 1066,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/abr-hearing-test-claim.html",
+    "prose_chars": 1215,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/age13-composite-resin-coverage-update.html",
+    "prose_chars": 1394,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/anal-surgery-outpatient-dressing-claim.html",
+    "prose_chars": 1376,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/audiometry-test-vs-hearing-aid.html",
+    "prose_chars": 989,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/breast-ultrasound-silbi-purpose.html",
+    "prose_chars": 1168,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/cancelled-surgery-test-anesthesia-claim.html",
+    "prose_chars": 1455,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/cartistem-medical-necessity-supplement.html",
+    "prose_chars": 885,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/cartistem-silbi-claim.html",
+    "prose_chars": 2255,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/cataract-preoperative-test-claim.html",
+    "prose_chars": 994,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/cervical-biopsy-pathology-claim.html",
+    "prose_chars": 979,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/checkup-followup-test-insurance.html",
+    "prose_chars": 1767,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/claim-photo-upload-error.html",
+    "prose_chars": 3159,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/comprehensive-psychological-test-claim.html",
+    "prose_chars": 1116,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/corrected-hospital-bill-insurance-claim.html",
+    "prose_chars": 595,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/covered-vs-noncovered-medical-costs.html",
+    "prose_chars": 2005,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/cpap-rental-private-insurance-costs.html",
+    "prose_chars": 996,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/ct-scan-cost-claim.html",
+    "prose_chars": 1071,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/current-silbi.html",
+    "prose_chars": 1008,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/cystoscopy-exam-biopsy-claim.html",
+    "prose_chars": 945,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/deceased-parent-unclaimed-medical-bills.html",
+    "prose_chars": 1253,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/deductible-vs-copayment.html",
+    "prose_chars": 1675,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/dementia-designated-proxy-claimant.html",
+    "prose_chars": 1084,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/dental-covered-medical-expense-claim.html",
+    "prose_chars": 1380,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/emergency-room-cost-claim.html",
+    "prose_chars": 965,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/emg-nerve-conduction-test-claim.html",
+    "prose_chars": 935,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/flu-test-cost-claim.html",
+    "prose_chars": 1013,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/foreign-resident-name-id-claim.html",
+    "prose_chars": 1138,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/gastroscopy-biopsy-pathology-cost.html",
+    "prose_chars": 1098,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/generation-comparison.html",
+    "prose_chars": 1076,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/group-silbi-after-resignation-claim.html",
+    "prose_chars": 1344,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/group-to-personal-silbi-conversion-retirement.html",
+    "prose_chars": 1387,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/h-pylori-eradication-pharmacy-test.html",
+    "prose_chars": 1060,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/heart-echo-exam-purpose.html",
+    "prose_chars": 1069,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/hemorrhoid-surgery-silbi-claim.html",
+    "prose_chars": 1574,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/holter-ambulatory-ecg-claim.html",
+    "prose_chars": 922,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/hometax-silson-payment-record-mismatch.html",
+    "prose_chars": 1447,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/hospital-bill-correction-silbi-claim.html",
+    "prose_chars": 1002,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/hospital-interim-bill-silbi-claim.html",
+    "prose_chars": 631,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/hospital-receipt-vs-payment-certificate.html",
+    "prose_chars": 636,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/impedance-tympanometry-test-claim.html",
+    "prose_chars": 926,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/independent-loss-adjuster-appointment-cost.html",
+    "prose_chars": 1159,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/index.html",
+    "prose_chars": 4589,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/infertility-test-treatment-support-claim.html",
+    "prose_chars": 1095,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/jaw-joint-treatment-splint-claim.html",
+    "prose_chars": 1079,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/knee-surgery-rehabilitation-hospital-transfer-claim.html",
+    "prose_chars": 1739,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/korean-medicine-covered-silbi-claim.html",
+    "prose_chars": 1354,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/korean-medicine-western-collaborative-bill.html",
+    "prose_chars": 1023,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/leqembi-silbi-claim.html",
+    "prose_chars": 1912,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/mammotome-day-admission.html",
+    "prose_chars": 1443,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/mammotome-low-payout.html",
+    "prose_chars": 1462,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/mammotome-silbi-claim.html",
+    "prose_chars": 3808,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/manual-therapy-silbi-claim.html",
+    "prose_chars": 3057,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/mast-allergy-test-claim.html",
+    "prose_chars": 1041,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/medical-aid-recipient-silbi-claim.html",
+    "prose_chars": 1344,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/medical-certificate-fee-insurance.html",
+    "prose_chars": 2508,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/mri-silbi-claim.html",
+    "prose_chars": 1768,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/multiple-silbi-insurers-document-forwarding.html",
+    "prose_chars": 871,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/neuropsychological-snsb-test-claim.html",
+    "prose_chars": 1042,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/nhis-ineligible-medical-cost-silbi.html",
+    "prose_chars": 1075,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/noncovered-itemized-bill-silbi-documents.html",
+    "prose_chars": 905,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/osteoporosis-injection-drug-bill.html",
+    "prose_chars": 1014,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/outpatient-prescription-diagnosis-code.html",
+    "prose_chars": 826,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/overseas-stay-premium-refund-documents.html",
+    "prose_chars": 1665,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/personal-silbi-resume-after-group-end.html",
+    "prose_chars": 1580,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/pharmacy-prescription-claim.html",
+    "prose_chars": 1049,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/post-travel-domestic-followup-silbi.html",
+    "prose_chars": 775,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/predeparture-overseas-premium-suspension.html",
+    "prose_chars": 1494,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/prostate-mri-cost-claim.html",
+    "prose_chars": 1044,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/prostate-ultrasound-cost-claim.html",
+    "prose_chars": 1166,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/psychiatry-covered-silbi-documents.html",
+    "prose_chars": 1378,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/pulmonary-function-test-purpose.html",
+    "prose_chars": 937,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/renamed-person-silbi-documents.html",
+    "prose_chars": 1400,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/root-canal-crown-same-tooth-claim.html",
+    "prose_chars": 1017,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/sedation-mri-cost-claim.html",
+    "prose_chars": 1565,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/septoplasty-with-rhinoplasty-silbi.html",
+    "prose_chars": 1194,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/silbi-medical-advice-consent.html",
+    "prose_chars": 1296,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/silson24-hospital-not-found.html",
+    "prose_chars": 1907,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/silson24-naver-toss-in-app-claim.html",
+    "prose_chars": 1315,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/silson24-parent-third-party-claim.html",
+    "prose_chars": 1282,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/silson24-transfer-failure.html",
+    "prose_chars": 3224,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/simplified-silbi-prescription-exclusion.html",
+    "prose_chars": 1209,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/single-room-charge-difference.html",
+    "prose_chars": 1211,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/sleep-study-cost-insurance.html",
+    "prose_chars": 3027,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/terminated-policy-past-treatment-claim.html",
+    "prose_chars": 1276,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/thyroid-nodule-rfa-silbi-claim.html",
+    "prose_chars": 2127,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/thyroid-ultrasound-test-vs-rfa.html",
+    "prose_chars": 1030,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/treatment-material-cost-silbi.html",
+    "prose_chars": 2761,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/treatment-purpose-vs-cosmetic-insurance.html",
+    "prose_chars": 1338,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/urodynamic-study-cost-claim.html",
+    "prose_chars": 989,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/uroflowmetry-residual-urine-test-claim.html",
+    "prose_chars": 981,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/uterine-fibroid-hifu-insurance.html",
+    "prose_chars": 1148,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/varicose-compression-stocking-cost.html",
+    "prose_chars": 1104,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/varicose-laser-silbi-claim.html",
+    "prose_chars": 1883,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/varicose-radiofrequency-insurance.html",
+    "prose_chars": 1696,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/varicose-vein-silbi-claim.html",
+    "prose_chars": 3302,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/varicose-venaseal-clarivein-silbi.html",
+    "prose_chars": 1687,
+    "manual_units": 1
+  },
+  {
+    "file": "silbi/vestibular-function-test-claim.html",
+    "prose_chars": 1055,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/vitamin-infusion-drug-purpose.html",
+    "prose_chars": 1222,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/wart-cryotherapy-policy-exclusions.html",
+    "prose_chars": 985,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/workers-compensation-silbi-balance.html",
+    "prose_chars": 1205,
+    "manual_units": 0
+  },
+  {
+    "file": "silbi/yearend-medical-tax-insurance-reimbursement.html",
+    "prose_chars": 1604,
+    "manual_units": 1
+  },
+  {
+    "file": "standards/actual-vs-fixed-benefit.html",
+    "prose_chars": 2499,
+    "manual_units": 1
+  },
+  {
+    "file": "standards/auto-liability-one-vs-two.html",
+    "prose_chars": 1252,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/dental-insurance-waiting-reduction.html",
+    "prose_chars": 1123,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/disclosure-vs-notification-duty.html",
+    "prose_chars": 1295,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/duplicate-vs-coinsurance.html",
+    "prose_chars": 1474,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/full-partial-over-insurance.html",
+    "prose_chars": 1280,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/indemnity-proportional-compensation.html",
+    "prose_chars": 1609,
+    "manual_units": 1
+  },
+  {
+    "file": "standards/index.html",
+    "prose_chars": 940,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/insurable-value-vs-insured-amount.html",
+    "prose_chars": 1828,
+    "manual_units": 1
+  },
+  {
+    "file": "standards/main-contract-vs-rider.html",
+    "prose_chars": 1247,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/page/2/index.html",
+    "prose_chars": 708,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/personal-injury-vs-auto-injury.html",
+    "prose_chars": 1300,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/policy-amendment-renewal-reentry-conversion.html",
+    "prose_chars": 1451,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/policyholder-insured-beneficiary.html",
+    "prose_chars": 1596,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/premium-benefit-surrender-value.html",
+    "prose_chars": 1501,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/reinstatement-renewal-reenrollment.html",
+    "prose_chars": 1304,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/renewable-vs-nonrenewable.html",
+    "prose_chars": 1197,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/termination-invalidity-cancellation-withdrawal.html",
+    "prose_chars": 1364,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/third-sector-insurance.html",
+    "prose_chars": 1240,
+    "manual_units": 0
+  },
+  {
+    "file": "standards/waiting-reduction-exclusion.html",
+    "prose_chars": 1297,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/116-disease-vs-tier-surgery-benefit.html",
+    "prose_chars": 1476,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/achilles-rupture-repair-claim.html",
+    "prose_chars": 1362,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/acl-reconstruction.html",
+    "prose_chars": 1358,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/adenomyosis-hysterectomy-benefit.html",
+    "prose_chars": 820,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/anal-abscess-drainage-benefit.html",
+    "prose_chars": 790,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/anal-fissure-surgery-benefit.html",
+    "prose_chars": 1280,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/anal-fistula-seton-staged-claim.html",
+    "prose_chars": 1286,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/anal-fistula-surgery-benefit.html",
+    "prose_chars": 1600,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/appendectomy.html",
+    "prose_chars": 1251,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/baker-cyst-operation-claim.html",
+    "prose_chars": 1134,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/benign-thyroid-nodule-surgery-benefit.html",
+    "prose_chars": 941,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/biliary-stent-removal-replacement-benefit.html",
+    "prose_chars": 849,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/bph-surgery-benefit.html",
+    "prose_chars": 1092,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/breast-duct-excision-benefit.html",
+    "prose_chars": 797,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/breast-fibroadenoma-excision-benefit.html",
+    "prose_chars": 872,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/calcific-tendinitis-deposit-removal-claim.html",
+    "prose_chars": 1093,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/carpal-tunnel-surgery-benefit.html",
+    "prose_chars": 1391,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/cartistem-concurrent-procedure-records.html",
+    "prose_chars": 882,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/cartistem-high-tibial-osteotomy-claim.html",
+    "prose_chars": 1293,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/cataract-surgery-benefit.html",
+    "prose_chars": 3008,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/cervical-disc-surgery-benefit.html",
+    "prose_chars": 804,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/clavicle-fracture-fixation-claim.html",
+    "prose_chars": 992,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/cochlear-implant-surgery-cost-claim.html",
+    "prose_chars": 1298,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/cubital-tunnel-ulnar-nerve-surgery-claim.html",
+    "prose_chars": 1091,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/de-quervain-release-claim-documents.html",
+    "prose_chars": 1165,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/diabetic-retinopathy-vitrectomy-benefit.html",
+    "prose_chars": 869,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/disease-vs-type-surgery-benefit.html",
+    "prose_chars": 1450,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/distal-radius-fracture-fixation-claim.html",
+    "prose_chars": 1145,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/diverticulitis-colectomy-claim-documents.html",
+    "prose_chars": 1182,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/dupuytren-fasciectomy-surgery-claim.html",
+    "prose_chars": 1090,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/empyema-pleural-decortication-claim.html",
+    "prose_chars": 1275,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/endometrial-polyp-hysteroscopy-benefit.html",
+    "prose_chars": 942,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/endometriosis-laparoscopy-benefit.html",
+    "prose_chars": 1140,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/epidermal-cyst-drainage-vs-excision.html",
+    "prose_chars": 917,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/ercp.html",
+    "prose_chars": 1523,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/femoral-head-osteonecrosis-core-decompression-claim.html",
+    "prose_chars": 1305,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/fibroid.html",
+    "prose_chars": 1233,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/fracture-hardware-removal-benefit.html",
+    "prose_chars": 1573,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/frenotomy-child-insurance-documents.html",
+    "prose_chars": 1446,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/frozen-shoulder-capsular-release-claim.html",
+    "prose_chars": 1027,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/gallbladder-ercp-combined-claim.html",
+    "prose_chars": 737,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/gallbladder-laparoscopy-open-conversion-benefit.html",
+    "prose_chars": 857,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/gallbladder-surgery-benefit.html",
+    "prose_chars": 2993,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/ganglion-aspiration-excision-claim.html",
+    "prose_chars": 1423,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/gastric-adenoma-esd-claim-documents.html",
+    "prose_chars": 1433,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/glaucoma-surgery-benefit.html",
+    "prose_chars": 737,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hallux-valgus-osteotomy-claim.html",
+    "prose_chars": 1397,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-fistula-same-day-claim.html",
+    "prose_chars": 1436,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-ligation-benefit.html",
+    "prose_chars": 580,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-pph-stapled-surgery-claim.html",
+    "prose_chars": 1225,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-repeat-surgery-benefit.html",
+    "prose_chars": 619,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-surgery-benefit.html",
+    "prose_chars": 1949,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/hidradenitis-suppurativa-excision-claim.html",
+    "prose_chars": 1334,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hip-arthroplasty-claim-documents.html",
+    "prose_chars": 1070,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/hyperhidrosis-sympathetic-surgery-claim.html",
+    "prose_chars": 1096,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/index.html",
+    "prose_chars": 6182,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/ingrown-toenail-operation-claim.html",
+    "prose_chars": 1184,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/inguinal-hernia-surgery-code.html",
+    "prose_chars": 1501,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/injury-surgery-classification.html",
+    "prose_chars": 2371,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/iol-dislocation-reoperation-insurance.html",
+    "prose_chars": 1414,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/knee-replacement.html",
+    "prose_chars": 1249,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/lipoma-excision-operation-record.html",
+    "prose_chars": 942,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/lumbar-disc.html",
+    "prose_chars": 1315,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/mammotome-surgery-benefit.html",
+    "prose_chars": 1448,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/meniscus-repair-vs-meniscectomy-benefit.html",
+    "prose_chars": 1649,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/osteomyelitis-debridement-sequestrectomy-claim.html",
+    "prose_chars": 1361,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/otosclerosis-stapes-surgery-claim.html",
+    "prose_chars": 1257,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/ovarian-cyst-surgery-benefit.html",
+    "prose_chars": 1227,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/percutaneous-kidney-stone-surgery-benefit.html",
+    "prose_chars": 800,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/pilonidal-disease-operation-claim.html",
+    "prose_chars": 1002,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/plantar-fasciitis-release-benefit.html",
+    "prose_chars": 753,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/pneumothorax-chest-tube-vats-claim.html",
+    "prose_chars": 1069,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/preauricular-fistula-excision-claim.html",
+    "prose_chars": 1228,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/proximal-humerus-fracture-surgery-claim.html",
+    "prose_chars": 1247,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/ptbd-biliary-drainage-insurance.html",
+    "prose_chars": 1342,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/pterygium-excision-graft-claim.html",
+    "prose_chars": 1370,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/ptosis-surgery-benefit.html",
+    "prose_chars": 871,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/repeated-ercp-surgery-benefit.html",
+    "prose_chars": 861,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/retinal-detachment-surgery-benefit.html",
+    "prose_chars": 749,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/rotator-cuff.html",
+    "prose_chars": 1272,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/same-surgery-different-policy-tiers.html",
+    "prose_chars": 1188,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/scaphoid-nonunion-bone-graft-claim.html",
+    "prose_chars": 1304,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/second-tier-surgery-benefit.html",
+    "prose_chars": 1941,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/secondary-cataract-laser-benefit.html",
+    "prose_chars": 830,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/septic-arthritis-lavage-claim.html",
+    "prose_chars": 1327,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/shoulder-dislocation-bankart-repair-claim.html",
+    "prose_chars": 1374,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/sleep-apnea-throat-surgery-benefit.html",
+    "prose_chars": 808,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/spinal-stenosis-surgery-benefit.html",
+    "prose_chars": 886,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/splenectomy-injury-disease-documents.html",
+    "prose_chars": 1353,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/stye-chalazion-incision-claim-documents.html",
+    "prose_chars": 1160,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/subtotal-cholecystectomy-insurance-documents.html",
+    "prose_chars": 1377,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/surgery-benefit-amount-review.html",
+    "prose_chars": 574,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/surgery-classification.html",
+    "prose_chars": 3844,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/surgery-code-insurance-guide.html",
+    "prose_chars": 2082,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/surgery-name-mismatch.html",
+    "prose_chars": 2066,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/tear-duct-dcr-insurance-documents.html",
+    "prose_chars": 1382,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/tfcc-repair-debridement-claim.html",
+    "prose_chars": 1394,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/third-tier-surgery-classification.html",
+    "prose_chars": 1950,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/thyroid-nodule-rfa-surgery-benefit.html",
+    "prose_chars": 1144,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/thyroid-surgery-benefit.html",
+    "prose_chars": 1671,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/tonsil-adenoid-same-day-benefit.html",
+    "prose_chars": 1094,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/tonsillectomy-surgery-benefit.html",
+    "prose_chars": 961,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/trigger-finger-release-claim.html",
+    "prose_chars": 1453,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/tympanoplasty-ear-surgery-claim.html",
+    "prose_chars": 1434,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/type-surgery-benefit-claim.html",
+    "prose_chars": 1864,
+    "manual_units": 1
+  },
+  {
+    "file": "surgery-benefit/ureteroscopy.html",
+    "prose_chars": 1445,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/varicocele-surgery-benefit.html",
+    "prose_chars": 874,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/vertebral-compression-fracture-vertebroplasty-claim.html",
+    "prose_chars": 1173,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/vocal-polyp-surgery-benefit.html",
+    "prose_chars": 842,
+    "manual_units": 0
+  },
+  {
+    "file": "surgery-benefit/wound-suture-specific-rider.html",
+    "prose_chars": 1081,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/cancer-special-copayment-registration.html",
+    "prose_chars": 1171,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/cartistem-stem-cell-knee-cost.html",
+    "prose_chars": 1338,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/catastrophic-medical-expense-application.html",
+    "prose_chars": 1201,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/closed-hospital-consumer-relief-eligibility.html",
+    "prose_chars": 2062,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/closed-hospital-prepaid-card-installment.html",
+    "prose_chars": 1899,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/continuous-glucose-monitor-device-sensor-support.html",
+    "prose_chars": 1497,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/cpap-insurance-registration-adherence.html",
+    "prose_chars": 1389,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/dementia-test-cost-support-referral.html",
+    "prose_chars": 984,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/dental-implant-health-insurance.html",
+    "prose_chars": 1033,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/denture-insurance-registration-cost.html",
+    "prose_chars": 1003,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/diabetes-consumables-reimbursement-documents.html",
+    "prose_chars": 1000,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/glycogen-storage-glucose-supplies-support.html",
+    "prose_chars": 1393,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/hearing-aid-subsidy-before-purchase.html",
+    "prose_chars": 1159,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/home-oxygen-rental-reimbursement.html",
+    "prose_chars": 1263,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/hospital-card-cancellation-refund-status-check.html",
+    "prose_chars": 2015,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/hospital-refund-cash-receipt-cancellation-check.html",
+    "prose_chars": 1469,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/hospital-refund-consumer-dispute-mediation.html",
+    "prose_chars": 2074,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/hospital-refund-consumer-relief-proxy-documents.html",
+    "prose_chars": 2023,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/hospital-refund-mediation-nonperformance-records.html",
+    "prose_chars": 1709,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/hospital-refund-notice-delivery-records.html",
+    "prose_chars": 1650,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/index.html",
+    "prose_chars": 3021,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/jascayd-nerandomilast-cost-check.html",
+    "prose_chars": 1384,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/leqembi-cost-insurance.html",
+    "prose_chars": 1077,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/livdelzi-approval-coverage-check.html",
+    "prose_chars": 1474,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/longtermcare-copay-reduction-status-check.html",
+    "prose_chars": 1569,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/nhis-copayment-refund-notice.html",
+    "prose_chars": 1320,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/noncovered-cost-price-comparison.html",
+    "prose_chars": 1399,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/noncovered-cost-review-request.html",
+    "prose_chars": 1073,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/out-of-pocket-cap-refund.html",
+    "prose_chars": 1125,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/padcev-keytruda-combination-coverage.html",
+    "prose_chars": 1435,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/peritoneal-dialysis-supplies-reimbursement.html",
+    "prose_chars": 975,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/powered-wheelchair-insurance-preapproval.html",
+    "prose_chars": 958,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/qinlock-ripretinib-coverage-check.html",
+    "prose_chars": 1606,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/rare-disease-copayment-december-2026.html",
+    "prose_chars": 1379,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/rare-disease-reregistration-evidence.html",
+    "prose_chars": 1536,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/retevmo-ret-test-coverage.html",
+    "prose_chars": 1493,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/scaling-health-insurance-2026.html",
+    "prose_chars": 786,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/senior-eye-surgery-cost-aid-application.html",
+    "prose_chars": 897,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/senior-knee-surgery-aid-before-operation.html",
+    "prose_chars": 1114,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/surgery-deposit-cancellation-refund-records.html",
+    "prose_chars": 2035,
+    "manual_units": 1
+  },
+  {
+    "file": "treatment-costs/urinary-catheter-reimbursement-update.html",
+    "prose_chars": 1463,
+    "manual_units": 0
+  },
+  {
+    "file": "treatment-costs/vyloy-health-insurance-eligibility.html",
+    "prose_chars": 1460,
+    "manual_units": 0
+  },
+  {
+    "file": "underwriting/index.html",
+    "prose_chars": 238,
+    "manual_units": 0
+  },
+  {
+    "file": "underwriting/simplified-health-insurance-cancer-brain.html",
+    "prose_chars": 880,
+    "manual_units": 0
+  }
+]

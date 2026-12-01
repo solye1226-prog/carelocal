@@ -1,0 +1,4826 @@
+[
+  {
+    "file": "cancers/bladder-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/breast-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/cervical-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/colorectal-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/kidney-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/liver-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/lung-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/ovarian-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/pancreatic-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/prostate-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/stomach-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cancers/thyroid-cancer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/als-specialist-nursing-hospital-pilot.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/caregiver-insurance-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/caregiver-insurance-renewal-period.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/integrated-nursing-care-cost-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "caregiver/longterm-care-welfare-equipment-limit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "cases/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/abnormal-results.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/cancer-screening.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/cervical-screening-ascus-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/cervical-screening-report-2027-change.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/chest-xray-abnormal-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/driving-license-renewal-health-checkup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/employment-health-checkup-substitute-notice.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/endoscopy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/fatty-liver-ultrasound-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/fecal-occult-blood-positive.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/gallbladder-polyp-ultrasound-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/gastric-intestinal-metaplasia-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-20s.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-30s.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-40s.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-50s.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-60plus.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-cholesterol-abnormal.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-confirmatory-test.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-fasting-medication.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-hematuria.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-high-blood-pressure.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-high-fasting-glucose.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-high-liver-enzymes.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-low-egfr.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-low-hemoglobin.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-proteinuria.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-result-reissue.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/health-checkup-target-2026.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/high-psa-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/kidney-cyst-ultrasound-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/mammography-abnormal-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/missed-health-checkup-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/national-biobank-noncheckup-participation.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/national-health-checkup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/osteopenia-bone-density-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/special-vs-general-occupational-checkup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/thyroid-tsh-abnormal-followup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "checkups/workplace-health-checkup-missed-penalty.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/appendicitis-surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/bile-culture-vs-pathology-records.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cancer-diagnosis-benefit-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cataract-both-eyes-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cataract-day-surgery-inpatient-outpatient.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cataract-multifocal-lens-silbi.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cataract-slitlamp-records.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cataract-surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/cholesteatoma-ear-surgery-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/claim-paid-no-bank-deposit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/closed-hospital-records-request.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/colonoscopy-polyp-insurance-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/contrast-adverse-reaction-relief-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/dental-crown-insurance-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/dental-extraction-implant-dates.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/dental-implant-insurance-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/discharge-day-outpatient-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/dormant-insurance-payment-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/downstairs-water-leak-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/driver-injury-14.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/duplicate-insurance-claim-receipt.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/english-operative-record-insurance-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/entry-departure-certificate-silbi-submission.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/epost-silbi-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/family-liability-water-leak-deductible.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/family-proxy-insurance-claim-form.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/gallbladder-pathology-request.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/gallbladder-polyp-surgery-insurance-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/gallstone-surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/hemorrhoid-surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/hidden-insurance-vs-unclaimed-medical-bills.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/home-fire-insurance-water-leak.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/hospital-receipt-reissue.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/hospitalization-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/hydrocele-surgery-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/inguinal-hernia-surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-beneficiary-bank-account-mismatch.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-appeal.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-bank-account-change.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-denial-reasons.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-form-writing.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-limitation.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-method.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-missing-visit-date.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-original-documents-request.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-payment-delay.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-payout-period.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-period.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-process.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-claim-supplement-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/insurance-payment-statement-certificate.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/iol-implant-card-lost-records.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/knee-surgery-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/leqembi-mri-different-hospitals.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/leqembi-repeat-claim-ledger.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/mammotome-claim-denied.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/mammotome-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/medical-certificate-online-first-issue.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/medical-expense-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/medical-records-proxy-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/minor-child-insurance-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/multiple-polyps-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/operative-record-retention-period.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/operative-record-upload-missing-pages.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/overseas-hospital-bill-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/overseas-hospital-card-slip-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/overseas-medical-note-diagnosis-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/overseas-pharmacy-prescription-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/page/2/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/page/3/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/past-surgery-history-lookup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/polyp-pathology-diagnosis-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/polyp-removal-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/polyp-removal-surgery-benefit-tier.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/primary-secondary-diagnosis-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/salivary-stone-surgery-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/same-day-multiple-departments-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/same-tooth-repeat-dental-treatment-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/screening-polyp-removal-silbi.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/silbi-fixed-surgery-same-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/sinus-endoscopic-surgery-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/spouse-card-medical-bill-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-certificate-missing-diagnosis.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-certificate-unavailable.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-claim-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-first-diagnosis-later-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-record-additional-request.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/surgery-record-certificate-mismatch.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/traffic-accident-outpatient-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/urinary-stone-treatment-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/uterine-fibroid-surgery-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "claims/varicose-insurance-low-payout-denied.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/brain-heart-major-treatment-vs-diagnosis.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/cdr-gds-dementia-scale-difference.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/cerebrovascular-benefit-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/cerebrovascular-living-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/dementia-diagnosis-benefit-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/integrated-cancer-metastasis-vs-rediagnosis.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/reproductive-cancer-radiation-rider-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/three-disease-outpatient-daily-hospital-tier.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "diagnosis-benefit/thyroid-cancer-benefit-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/alzheimer-injection-therapy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/amc-external-image-cd-registration.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/amc-home-nursing-service-area.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/amc-noncovered-price-material-drug.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/cancer-treatment-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/caregiver-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/cgm-clarity-report-clinic-sharing.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/cgm-fingerstick-reading-mismatch-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/contrast-reaction-drug-safety-card.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/covid-vaccine-2026-high-risk-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/ct-mri-image-cd-transfer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/designated-blood-donation-recipient-number.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/dexcom-g7-airport-security-travel-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/dexcom-g7-sensor-failure-replacement-evidence.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/dexcom-g7-smartphone-change-pairing-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/dispensed-prescription-medicine-return-refund.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/dur-duplicate-prescription-warning-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/flu-vaccination-2026.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/glp1-pregnancy-planning-official-guide.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/heavy-ion-therapy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/hira-medication-history-before-admission.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/home-nursing-before-discharge.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/hospice-provider-type-cost-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/inpatient-personal-medicine-handover.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/iol-mri-device-information-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-hospitalization-pause.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-order-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-provider-change.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-provider-search.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/longtermcare-home-nursing-service-record-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/lost-prescription-reissue-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/medical-dispute-counselling-records.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/medical-information-exchange-consent-transfer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/medicine-driving-warning-label-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/medicine-recall-lot-number-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/mobile-health-insurance-id-error.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/moonlight-childrens-hospital-night-search.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/mri-cgm-insulin-pump-preparation.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/mri-transdermal-patch-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/my-health-record-missing-hospital-data.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/night-hospital-checklist.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/nursing-hospital-referral-prescription-medicine.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/parent-prescription-proxy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/pathology-slide-loan-return.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/patient-drug-adverse-event-report.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/personal-medical-narcotics-history-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/pharmacy-dispensing-record-copy-request.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/pharmacy-substitution-dispensed-medicine-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/postdischarge-home-rehabilitation-consultation.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/private-ambulance-quality-pilot-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/proton-therapy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/psychiatry-first-visit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/recovery-rehabilitation-designation-transfer-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/rehab-inpatient-other-hospital-referral.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/robotic-surgery.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/severance-first-reservation-referral-upload.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/severance-healthcheck-national-screening.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/severance-record-copy-proxy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/single-use-eye-drops-opened-disposal-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/smc-first-visit-quick-reservation.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/smc-medical-certificate-first-reissue.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/smc-receipt-itemized-bill-download.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-admission-room-assignment.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-advance-directive-counselling.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-day-surgery-call-guardian.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-discharge-payment-medicine.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-emergency-discharge-next-visit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-first-visit-referral.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-hipass-card-exclusions.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-integrated-nursing-ward-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-parking-admission-discharge.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-sign-language-interpreter-reservation.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snubh-visiting-ward-guardian.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snuh-appointment-cancel-test-prepaid.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snuh-cancer-information-education-center.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snuh-external-image-cd-usb.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/snuh-surgery-record-certificate.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/sunday-hospital-checklist.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/tablet-splitting-warning-product-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/targeted-immunotherapy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/telemedicine-first-visit-proposed-rules.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/temporary-wheelchair-free-rental.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/tertiary-hospital-referral-checkup.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/unlabelled-pill-identification-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "guides/unused-prescription-medicine-disposal.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "hospitals/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "hospitals/seoul/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "hospitals/seoul/psychiatry-sunday.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "hospitals/seoul/sunday.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "insurance-companies/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "legal/about.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "legal/contact.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "legal/disclaimer.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "legal/privacy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/abdominal-ultrasound-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/abr-hearing-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/age13-composite-resin-coverage-update.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/anal-surgery-outpatient-dressing-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/audiometry-test-vs-hearing-aid.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/breast-ultrasound-silbi-purpose.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cancelled-surgery-test-anesthesia-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cartistem-medical-necessity-supplement.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cartistem-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cataract-preoperative-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cervical-biopsy-pathology-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/checkup-followup-test-insurance.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/claim-photo-upload-error.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/comprehensive-psychological-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/corrected-hospital-bill-insurance-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/covered-vs-noncovered-medical-costs.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cpap-rental-private-insurance-costs.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/ct-scan-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/current-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/cystoscopy-exam-biopsy-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/deceased-parent-unclaimed-medical-bills.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/deductible-vs-copayment.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/dementia-designated-proxy-claimant.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/dental-covered-medical-expense-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/emergency-room-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/emg-nerve-conduction-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/flu-test-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/foreign-resident-name-id-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/gastroscopy-biopsy-pathology-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/generation-comparison.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/group-silbi-after-resignation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/group-to-personal-silbi-conversion-retirement.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/h-pylori-eradication-pharmacy-test.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/heart-echo-exam-purpose.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/hemorrhoid-surgery-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/holter-ambulatory-ecg-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/hometax-silson-payment-record-mismatch.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/hospital-bill-correction-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/hospital-interim-bill-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/hospital-receipt-vs-payment-certificate.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/impedance-tympanometry-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/independent-loss-adjuster-appointment-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/infertility-test-treatment-support-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/jaw-joint-treatment-splint-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/knee-surgery-rehabilitation-hospital-transfer-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/korean-medicine-covered-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/korean-medicine-western-collaborative-bill.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/leqembi-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/mammotome-day-admission.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/mammotome-low-payout.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/mammotome-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/manual-therapy-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/mast-allergy-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/medical-aid-recipient-silbi-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/medical-certificate-fee-insurance.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/mri-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/multiple-silbi-insurers-document-forwarding.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/neuropsychological-snsb-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/nhis-ineligible-medical-cost-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/noncovered-itemized-bill-silbi-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/osteoporosis-injection-drug-bill.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/outpatient-prescription-diagnosis-code.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/overseas-stay-premium-refund-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/personal-silbi-resume-after-group-end.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/pharmacy-prescription-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/post-travel-domestic-followup-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/predeparture-overseas-premium-suspension.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/prostate-mri-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/prostate-ultrasound-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/psychiatry-covered-silbi-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/pulmonary-function-test-purpose.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/renamed-person-silbi-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/root-canal-crown-same-tooth-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/sedation-mri-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/septoplasty-with-rhinoplasty-silbi.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/silbi-medical-advice-consent.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/silson24-hospital-not-found.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/silson24-naver-toss-in-app-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/silson24-parent-third-party-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/silson24-transfer-failure.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/simplified-silbi-prescription-exclusion.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/single-room-charge-difference.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/sleep-study-cost-insurance.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/terminated-policy-past-treatment-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/thyroid-nodule-rfa-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/thyroid-ultrasound-test-vs-rfa.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/treatment-material-cost-silbi.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/treatment-purpose-vs-cosmetic-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/urodynamic-study-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/uroflowmetry-residual-urine-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/uterine-fibroid-hifu-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/varicose-compression-stocking-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/varicose-laser-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/varicose-radiofrequency-insurance.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/varicose-vein-silbi-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/varicose-venaseal-clarivein-silbi.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/vestibular-function-test-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/vitamin-infusion-drug-purpose.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/wart-cryotherapy-policy-exclusions.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/workers-compensation-silbi-balance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "silbi/yearend-medical-tax-insurance-reimbursement.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/actual-vs-fixed-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/auto-liability-one-vs-two.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/dental-insurance-waiting-reduction.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/disclosure-vs-notification-duty.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/duplicate-vs-coinsurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/full-partial-over-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/indemnity-proportional-compensation.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/insurable-value-vs-insured-amount.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/main-contract-vs-rider.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/page/2/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/personal-injury-vs-auto-injury.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/policy-amendment-renewal-reentry-conversion.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/policyholder-insured-beneficiary.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/premium-benefit-surrender-value.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/reinstatement-renewal-reenrollment.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/renewable-vs-nonrenewable.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/termination-invalidity-cancellation-withdrawal.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/third-sector-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "standards/waiting-reduction-exclusion.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/116-disease-vs-tier-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/achilles-rupture-repair-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/acl-reconstruction.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/adenomyosis-hysterectomy-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/anal-abscess-drainage-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/anal-fissure-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/anal-fistula-seton-staged-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/anal-fistula-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/appendectomy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/baker-cyst-operation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/benign-thyroid-nodule-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/biliary-stent-removal-replacement-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/bph-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/breast-duct-excision-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/breast-fibroadenoma-excision-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/calcific-tendinitis-deposit-removal-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/carpal-tunnel-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cartistem-concurrent-procedure-records.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cartistem-high-tibial-osteotomy-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cataract-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cervical-disc-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/clavicle-fracture-fixation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cochlear-implant-surgery-cost-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/cubital-tunnel-ulnar-nerve-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/de-quervain-release-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/diabetic-retinopathy-vitrectomy-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/disease-vs-type-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/distal-radius-fracture-fixation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/diverticulitis-colectomy-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/dupuytren-fasciectomy-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/empyema-pleural-decortication-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/endometrial-polyp-hysteroscopy-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/endometriosis-laparoscopy-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/epidermal-cyst-drainage-vs-excision.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ercp.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/femoral-head-osteonecrosis-core-decompression-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/fibroid.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/fracture-hardware-removal-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/frenotomy-child-insurance-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/frozen-shoulder-capsular-release-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/gallbladder-ercp-combined-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/gallbladder-laparoscopy-open-conversion-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/gallbladder-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ganglion-aspiration-excision-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/gastric-adenoma-esd-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/glaucoma-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hallux-valgus-osteotomy-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-fistula-same-day-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-ligation-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-pph-stapled-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-repeat-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hemorrhoid-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hidradenitis-suppurativa-excision-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hip-arthroplasty-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/hyperhidrosis-sympathetic-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ingrown-toenail-operation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/inguinal-hernia-surgery-code.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/injury-surgery-classification.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/iol-dislocation-reoperation-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/knee-replacement.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/lipoma-excision-operation-record.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/lumbar-disc.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/mammotome-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/meniscus-repair-vs-meniscectomy-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/osteomyelitis-debridement-sequestrectomy-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/otosclerosis-stapes-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ovarian-cyst-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/percutaneous-kidney-stone-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/pilonidal-disease-operation-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/plantar-fasciitis-release-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/pneumothorax-chest-tube-vats-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/preauricular-fistula-excision-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/proximal-humerus-fracture-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ptbd-biliary-drainage-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/pterygium-excision-graft-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ptosis-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/repeated-ercp-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/retinal-detachment-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/rotator-cuff.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/same-surgery-different-policy-tiers.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/scaphoid-nonunion-bone-graft-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/second-tier-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/secondary-cataract-laser-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/septic-arthritis-lavage-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/shoulder-dislocation-bankart-repair-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/sleep-apnea-throat-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/spinal-stenosis-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/splenectomy-injury-disease-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/stye-chalazion-incision-claim-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/subtotal-cholecystectomy-insurance-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/surgery-benefit-amount-review.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/surgery-classification.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/surgery-code-insurance-guide.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/surgery-name-mismatch.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/tear-duct-dcr-insurance-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/tfcc-repair-debridement-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/third-tier-surgery-classification.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/thyroid-nodule-rfa-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/thyroid-surgery-benefit.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/tonsil-adenoid-same-day-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/tonsillectomy-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/trigger-finger-release-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/tympanoplasty-ear-surgery-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/type-surgery-benefit-claim.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/ureteroscopy.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/varicocele-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/vertebral-compression-fracture-vertebroplasty-claim.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/vocal-polyp-surgery-benefit.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "surgery-benefit/wound-suture-specific-rider.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/cancer-special-copayment-registration.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/cartistem-stem-cell-knee-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/catastrophic-medical-expense-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/closed-hospital-consumer-relief-eligibility.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/closed-hospital-prepaid-card-installment.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/continuous-glucose-monitor-device-sensor-support.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/cpap-insurance-registration-adherence.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/dementia-test-cost-support-referral.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/dental-implant-health-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/denture-insurance-registration-cost.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/diabetes-consumables-reimbursement-documents.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/glycogen-storage-glucose-supplies-support.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hearing-aid-subsidy-before-purchase.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/home-oxygen-rental-reimbursement.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-card-cancellation-refund-status-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-refund-cash-receipt-cancellation-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-refund-consumer-dispute-mediation.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-refund-consumer-relief-proxy-documents.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-refund-mediation-nonperformance-records.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/hospital-refund-notice-delivery-records.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/jascayd-nerandomilast-cost-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/leqembi-cost-insurance.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/livdelzi-approval-coverage-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/longtermcare-copay-reduction-status-check.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/nhis-copayment-refund-notice.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/noncovered-cost-price-comparison.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/noncovered-cost-review-request.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/out-of-pocket-cap-refund.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/padcev-keytruda-combination-coverage.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/peritoneal-dialysis-supplies-reimbursement.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/powered-wheelchair-insurance-preapproval.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/qinlock-ripretinib-coverage-check.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/rare-disease-copayment-december-2026.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/rare-disease-reregistration-evidence.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/retevmo-ret-test-coverage.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/scaling-health-insurance-2026.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/senior-eye-surgery-cost-aid-application.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/senior-knee-surgery-aid-before-operation.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/surgery-deposit-cancellation-refund-records.html",
+    "units": 1,
+    "expected": 1,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/urinary-catheter-reimbursement-update.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "treatment-costs/vyloy-health-insurance-eligibility.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "underwriting/index.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  },
+  {
+    "file": "underwriting/simplified-health-insurance-cancer-brain.html",
+    "units": 0,
+    "expected": 0,
+    "main_unchanged": true,
+    "canonical_unchanged": true,
+    "no_direct_ad_loader": true,
+    "placement_outside_main": true
+  }
+]

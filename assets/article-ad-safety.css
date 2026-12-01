@@ -1,0 +1,30 @@
+/* A single, reserved end-of-article placement; never beside navigation or CTAs. */
+.carelocal-ad-safety {
+  width: 300px;
+  margin: 72px auto;
+  padding: 0;
+  position: static;
+  clear: both;
+  text-align: center;
+}
+.carelocal-ad-safety .carelocal-ad-label {
+  display: block;
+  margin: 0 0 12px;
+  color: #64748b;
+  font: 12px/20px system-ui, sans-serif;
+  letter-spacing: .04em;
+}
+.carelocal-ad-safety .carelocal-ad-space {
+  width: 300px;
+  height: 250px;
+  min-height: 250px;
+}
+.carelocal-ad-safety ins.adsbygoogle {
+  display: inline-block;
+  width: 300px;
+  height: 250px;
+}
+/* Do not request a unit that cannot fit. No CSS scaling or clipping of ads. */
+@media (max-width: 299px) {
+  .carelocal-ad-safety { display: none; }
+}
