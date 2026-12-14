@@ -1190,6 +1190,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/fourth-tier-surgery-classification",
+    "title": "4종 수술 종류와 분류표, 위·장·폐 수술 예시",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/fracture-hardware-removal-benefit",
     "title": "골절 핀·금속판 제거 수술비, 첫 수술과 다시 청구할 수 있을까?",
     "category": "수술비"

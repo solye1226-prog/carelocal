@@ -178,7 +178,13 @@ def new_tier(n):
  slug='fourth-tier-surgery-classification' if n==4 else 'fifth-tier-surgery-classification'
  title=f'{n}종 수술 종류와 분류표, '+('위·장·폐 수술 예시' if n==4 else '심장·뇌·장기이식·암 수술 예시')
  lead=f'<strong>{n}종 수술 종류</strong>에는 '+('위 절제, 장 관혈수술, 폐·기관지 관혈수술 등' if n==4 else '심장 내부 관혈수술, 두개내 관혈수술, 수용자의 장기이식, 일부 악성종양 근치수술 등')+'이 포함되는 약관 예시가 있습니다. 아래에서 실제 수술명과 조건을 함께 확인하세요. 장기 이름이나 진단명만으로 종수를 확정하지 않으며, 보험별 적용 약관이 다릅니다.'
- write_page(f'surgery-benefit/{slug}.html',title,f'{n}종 수술의 실제 약관 예시, 방법·제외 조건과 청구서류를 정리합니다. 상품·가입 시기에 따라 종수가 달라지는 점을 확인하세요.',lead,tier_content(n,FOUR if n==4 else FIVE),new=True,thumb=f'/assets/images/{slug}-thumb-20261214.webp',bodyimgs=['/assets/images/second-tier-surgery-benefit-policy.webp','/assets/images/second-tier-surgery-benefit-records.webp'])
+ body=tier_content(n,FOUR if n==4 else FIVE)
+ if n==4:
+  focused=section('worked-example','위 수술을 비교하는 가상 예시','<p>한 사람은 양성 위 병변을 내시경으로 절제했고, 다른 사람은 복강경으로 위 일부를 절제했다고 가정하겠습니다. 둘 다 “위 수술”이지만 시행 행위와 접근 방식이 다릅니다. 첫 수술은 내시경 수술 항목과 정의를, 두 번째는 위 절제 항목과 복강경 주석을 대조합니다. 실제 분류가 4종인지 확인할 때는 이 차이를 보여주는 수술명을 먼저 찾으세요.</p><p>가상의 비교이며 실제 개인의 지급 결과가 아닙니다. 암 근치수술이었다면 위 예시만 적용하지 않고 악성종양 수술표도 따로 확인해야 합니다.</p>')
+ else:
+  focused=section('worked-example','심장 수술인데 5종이 아닌 경우도 있나요?', '<p>이 예시 약관의 심장 내부 관혈수술과 뇌·심장 부위 카테터 등 경피적 수술은 서로 다른 항목입니다. 따라서 심장 판막을 직접 수술한 기록과 관상동맥 스텐트 시술 기록을 같은 항목에 넣으면 안 됩니다. “심장 치료를 받았다”는 사실보다 실제 행위와 방법이 중요합니다.</p>')+section('cancer-exceptions','암 수술 5종에서 특히 확인할 예외','<p>이 약관은 기타피부암의 관혈적 근치수술과 내시경·경피적 악성종양 수술을 별도 3종으로 두고, 제자리암·경계성종양은 일반 수술표를 적용하도록 안내합니다. 비고형암의 비관혈적 근치수술에는 별도 지침이 있으며, 약을 넣기 위한 중심정맥관 삽입만으로는 5종에 해당한다고 볼 수 없습니다.</p><p>병리 결과의 종양 분류, 실제 시행 치료, 계약상 수술 정의를 함께 확인하세요. 암 진단비와 종수술비는 각각 가입한 담보의 다른 지급 기준을 적용합니다.</p>')
+ body=body.replace('{{IMAGE2}}',focused+'{{IMAGE2}}')
+ write_page(f'surgery-benefit/{slug}.html',title,f'{n}종 수술의 실제 약관 예시, 방법·제외 조건과 청구서류를 정리합니다. 상품·가입 시기에 따라 종수가 달라지는 점을 확인하세요.',lead,body,new=True,thumb=f'/assets/images/{slug}-thumb-20261214.webp',bodyimgs=['/assets/images/second-tier-surgery-benefit-policy.webp','/assets/images/second-tier-surgery-benefit-records.webp'])
 
 def refresh(stage):
  improve_overview(stage)
