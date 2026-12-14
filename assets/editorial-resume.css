@@ -1,0 +1,14 @@
+.editorial-resume section { scroll-margin-top: 90px; }
+.editorial-resume blockquote { margin: 22px 0; padding: 20px; border-left: 4px solid #137c70; background: #f1f8f6; line-height: 1.9; overflow-wrap: anywhere; }
+.editorial-resume th, .editorial-resume td { vertical-align: top; line-height: 1.8; overflow-wrap: anywhere; }
+.editorial-resume .byline { font-size: .87rem; color: #56636a; }
+.editorial-resume details { padding: 16px; border: 1px solid #ccdcd5; border-radius: 8px; }
+.editorial-resume summary { cursor: pointer; font-weight: 700; }
+.editorial-resume .button { white-space: normal; max-width: 100%; }
+.editorial-resume img { max-width: 100%; height: auto; }
+@media(max-width:760px) {
+ .editorial-resume h1 { font-size: 1.85rem; line-height: 1.45; word-break: keep-all; }
+ .editorial-resume h2 { font-size: 1.4rem; line-height: 1.5; }
+ .editorial-resume p, .editorial-resume li { line-height: 1.9; }
+ .editorial-resume blockquote { padding: 14px; }
+}
