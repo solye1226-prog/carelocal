@@ -189,13 +189,16 @@ def new_tier(n):
 def refresh(stage):
  improve_overview(stage)
  # Add published child pages only; never create links to a not-yet-published article.
- for path in ['surgery-benefit/second-tier-surgery-benefit.html','surgery-benefit/third-tier-surgery-classification.html','claims/surgery-claim-documents.html']:
+ paths=['surgery-benefit/second-tier-surgery-benefit.html','surgery-benefit/third-tier-surgery-classification.html','claims/surgery-claim-documents.html']
+ if stage>=4:paths.append('surgery-benefit/fourth-tier-surgery-classification.html')
+ if stage>=5:paths.append('surgery-benefit/fifth-tier-surgery-classification.html')
+ for path in paths:
   s=BeautifulSoup((ROOT/path).read_text(encoding='utf8'),'html.parser')
   target=s.main.select_one('#related-tiers') or s.main.select_one('#surgery-specific-documents')
   for n in [4,5]:
    if stage>=n:
     slug='fourth' if n==4 else 'fifth';u=f'/surgery-benefit/{slug}-tier-surgery-classification'
-    if not target.find('a',href=u):target.append(BeautifulSoup(f'<p><a href="{u}">{n}종 수술 종류와 실제 예시</a></p>','html.parser'))
+    if path[:-5]!=u.lstrip('/') and not target.find('a',href=u):target.append(BeautifulSoup(f'<p><a href="{u}">{n}종 수술 종류와 실제 예시</a></p>','html.parser'))
   (ROOT/path).write_text(str(s),encoding='utf8')
  p=ROOT/'surgery-benefit/index.html';s=BeautifulSoup(p.read_text(encoding='utf8'),'html.parser')
  for n in [4,5]:

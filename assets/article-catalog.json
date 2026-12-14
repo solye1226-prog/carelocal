@@ -1190,6 +1190,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/fifth-tier-surgery-classification",
+    "title": "5종 수술 종류와 분류표, 심장·뇌·장기이식·암 수술 예시",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/fourth-tier-surgery-classification",
     "title": "4종 수술 종류와 분류표, 위·장·폐 수술 예시",
     "category": "수술비"
