@@ -651,7 +651,7 @@
   },
   {
     "path": "/silbi/hospital-receipt-vs-payment-certificate",
-    "title": "실비 청구 영수증과 진료비 납입확인서, 무엇이 다를까?",
+    "title": "진료비 납입확인서 영수증 차이, 실비 청구 서류 비교",
     "category": "실비보험"
   },
   {
@@ -1066,7 +1066,12 @@
   },
   {
     "path": "/surgery-benefit/bph-surgery-benefit",
-    "title": "전립선비대증 수술비 몇 종? 절제·레이저·결찰술 구분법",
+    "title": "전립선비대증 수술비 몇 종? 내시경·레이저·결찰술 비교",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/brain-aneurysm-clipping-coiling-insurance",
+    "title": "뇌동맥류 수술비 몇 종? 클립결찰술·코일색전술과 청구서류",
     "category": "수술비"
   },
   {
@@ -1117,6 +1122,11 @@
   {
     "path": "/surgery-benefit/cochlear-implant-surgery-cost-claim",
     "title": "인공와우 수술비, 건강보험·기기 비용과 수술비 청구서류 구분",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/coronary-bypass-cabg-stent-surgery-benefit",
+    "title": "관상동맥우회술 수술비 몇 종? CABG·스텐트와 청구서류",
     "category": "수술비"
   },
   {
@@ -1226,7 +1236,7 @@
   },
   {
     "path": "/surgery-benefit/gallbladder-surgery-benefit",
-    "title": "담낭제거수술 보험 몇 종? 담낭절제술 종수술비 확인법",
+    "title": "담낭제거수술 몇 종? 복강경 담낭절제술 수술비·청구서류",
     "category": "수술비"
   },
   {
@@ -1247,6 +1257,11 @@
   {
     "path": "/surgery-benefit/hallux-valgus-osteotomy-claim",
     "title": "무지외반증 수술비 청구서류, 절골술·내고정 기록 확인법",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/heart-valve-replacement-tavi-surgery-benefit",
+    "title": "심장판막 수술비 몇 종? 판막치환술·TAVI 청구서류 비교",
     "category": "수술비"
   },
   {
@@ -1321,7 +1336,7 @@
   },
   {
     "path": "/surgery-benefit/lumbar-disc",
-    "title": "허리디스크 수술비 몇종? 관혈·내시경 약관 예시와 청구서류",
+    "title": "허리디스크 수술비 몇 종? 관혈·내시경 수술과 청구 기록",
     "category": "수술비"
   },
   {
@@ -1347,6 +1362,11 @@
   {
     "path": "/surgery-benefit/ovarian-cyst-surgery-benefit",
     "title": "난소낭종 복강경 수술비, 낭종 제거와 난소 절제 기록 확인법",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/partial-nephrectomy-surgery-benefit-documents",
+    "title": "신장부분절제술 수술비, 신장암 전절제·병리결과와 청구서류",
     "category": "수술비"
   },
   {
@@ -1392,6 +1412,11 @@
   {
     "path": "/surgery-benefit/ptosis-surgery-benefit",
     "title": "안검하수 교정 수술비, 눈꺼풀올림근 절제술 확인법",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/pyeloplasty-upj-obstruction-surgery-insurance",
+    "title": "신우성형술 수술비, 신우요관이행부 협착·스텐트 청구서류",
     "category": "수술비"
   },
   {
@@ -1536,7 +1561,7 @@
   },
   {
     "path": "/surgery-benefit/ureteroscopy",
-    "title": "요로결석 수술비 몇종? 요관경·체외충격파쇄석술 비교",
+    "title": "요로결석 수술비 몇 종? 요관경·체외충격파와 반복 치료",
     "category": "수술비"
   },
   {
