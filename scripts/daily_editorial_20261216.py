@@ -192,4 +192,5 @@ def index_files():
 
 if __name__=='__main__':
  OUT.mkdir(exist_ok=True)
+ assert all(not (ROOT/('surgery-benefit/'+p['slug']+'.html')).exists() for p in POSTS), 'This publication batch has already run; use its report and do not replay mutations.'
  improve();publish_new();connect();index_files()
