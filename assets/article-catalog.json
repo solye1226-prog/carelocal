@@ -161,7 +161,7 @@
   },
   {
     "path": "/claims/hospital-receipt-reissue",
-    "title": "병원 영수증 재발급 방법, 분실·온라인·대리발급 준비",
+    "title": "병원 영수증 재발급: 온라인 신청·방문 준비물과 실비 청구",
     "category": "보험금 청구"
   },
   {
@@ -2216,7 +2216,7 @@
   },
   {
     "path": "/guides/ct-mri-image-cd-transfer",
-    "title": "MRI CT CD 발급 비용과 준비서류, 판독지·대리발급 차이",
+    "title": "MRI·CT CD 발급 비용·준비물: 판독지와 타병원 등록 방법",
     "category": "방문 가이드"
   },
   {
@@ -2576,7 +2576,7 @@
   },
   {
     "path": "/guides/tertiary-hospital-referral-checkup",
-    "title": "상급종합병원 진료의뢰서, 검진결과서로 대신할 수 있을까?",
+    "title": "진료의뢰서 발급·유효기간: 대학병원 제출과 검진결과서 차이",
     "category": "방문 가이드"
   },
   {
