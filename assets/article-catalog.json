@@ -1025,6 +1025,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/adrenalectomy-surgery-benefit-documents",
+    "title": "부신절제술 수술비 몇 종? 복강경·개복과 병리결과 확인",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/anal-abscess-drainage-benefit",
     "title": "항문주위농양 절개배농술 수술비, 치루 수술과 구분하기",
     "category": "수술비"
@@ -1145,6 +1150,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/dialysis-av-fistula-surgery-claim-documents",
+    "title": "동정맥루 수술비 청구서류, 투석혈관 조성술·재수술 구분",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/disease-vs-type-surgery-benefit",
     "title": "질병수술비와 종수술비 차이, 수술 후 두 담보를 확인하는 순서",
     "category": "수술비"
@@ -1211,7 +1221,7 @@
   },
   {
     "path": "/surgery-benefit/fracture-hardware-removal-benefit",
-    "title": "골절 핀·금속판 제거 수술비, 첫 수술과 다시 청구할 수 있을까?",
+    "title": "골절 핀·금속판 제거 수술비, 내고정물 제거 제외 조항 확인",
     "category": "수술비"
   },
   {
@@ -1316,7 +1326,7 @@
   },
   {
     "path": "/surgery-benefit/injury-surgery-classification",
-    "title": "상해 종수술비 분류표, 골절·인대 수술명과 특약 확인법",
+    "title": "상해 수술분류표 1~5종, 골절·인대 수술과 핀 제거 차이",
     "category": "수술비"
   },
   {
@@ -1341,7 +1351,7 @@
   },
   {
     "path": "/surgery-benefit/mammotome-surgery-benefit",
-    "title": "맘모톰 종수술비 몇 종? 질병수술비·실비와 구분하는 기준",
+    "title": "맘모톰 수술비 몇 종? 치료 목적·조직검사와 청구서류",
     "category": "수술비"
   },
   {
@@ -1417,6 +1427,11 @@
   {
     "path": "/surgery-benefit/pyeloplasty-upj-obstruction-surgery-insurance",
     "title": "신우성형술 수술비, 신우요관이행부 협착·스텐트 청구서류",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/radical-prostatectomy-cancer-claim-documents",
+    "title": "전립선암 수술비 청구서류, 근치적 전립선절제술·로봇 수술",
     "category": "수술비"
   },
   {
@@ -1501,7 +1516,7 @@
   },
   {
     "path": "/surgery-benefit/surgery-code-insurance-guide",
-    "title": "수술코드로 보험금 몇 종인지 알 수 있을까? 진단코드·행위코드·약관 구분법",
+    "title": "수술코드 조회 방법, 질병코드·행위코드·보험 종수 차이",
     "category": "수술비"
   },
   {
@@ -1522,6 +1537,11 @@
   {
     "path": "/surgery-benefit/third-tier-surgery-classification",
     "title": "3종 수술 종류와 수술분류표, 실제 예시·청구서류",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/thymectomy-surgery-benefit-documents",
+    "title": "흉선절제술 수술비 몇 종? 중증근무력증·흉선종 청구서류",
     "category": "수술비"
   },
   {
@@ -1565,6 +1585,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/urethral-stricture-urethrotomy-claim-documents",
+    "title": "요도협착 수술비 청구서류, 내요도절개술·요도성형술 차이",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/varicocele-surgery-benefit",
     "title": "정계정맥류 결찰술 수술비, 색전술과 구분하는 법",
     "category": "수술비"
@@ -1576,7 +1601,7 @@
   },
   {
     "path": "/surgery-benefit/vocal-polyp-surgery-benefit",
-    "title": "성대폴립 후두미세수술 수술비, 몇 종일까?",
+    "title": "성대폴립 수술비 몇 종? 후두미세수술·내시경과 청구서류",
     "category": "수술비"
   },
   {
