@@ -35,7 +35,7 @@
   <url><loc>https://hospital.hbuby.com/cancers/stomach-cancer</loc><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/cancers/liver-cancer</loc><priority>0.9</priority></url>
+  <url><loc>https://hospital.hbuby.com/cancers/liver-cancer</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/cancers/pancreatic-cancer</loc><lastmod>2026-12-18</lastmod></url>
@@ -137,7 +137,7 @@
   <url><loc>https://hospital.hbuby.com/diagnosis-benefit/cerebrovascular-living-cost</loc><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/</loc><lastmod>2026-11-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/surgery-benefit/surgery-classification</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
@@ -1426,4 +1426,9 @@
 <url><loc>https://hospital.hbuby.com/surgery-benefit/orchiectomy-surgery-benefit-pathology-documents</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/parotid-tumor-parotidectomy-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/tur-bt-bladder-tumor-resection-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/orchiopexy-undescended-torsion-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/radical-cystectomy-urinary-diversion-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/neck-lymph-node-dissection-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/bile-duct-resection-reconstruction-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/hepatectomy-partial-ablation-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

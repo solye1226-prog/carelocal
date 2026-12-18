@@ -1065,6 +1065,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/bile-duct-resection-reconstruction-claim-documents",
+    "title": "담관절제술 수술비, 담낭절제·ERCP와 청구서류 차이",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/biliary-stent-removal-replacement-benefit",
     "title": "담도 스텐트 제거·교체도 수술비 청구할까? 삽입 때와 다른 확인사항",
     "category": "수술비"
@@ -1305,6 +1310,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/hepatectomy-partial-ablation-claim-documents",
+    "title": "간절제술 수술비, 부분절제·소작술과 청구서류 비교",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/hidradenitis-suppurativa-excision-claim",
     "title": "화농성 한선염 수술비, 절개배농·병변절제 청구서류",
     "category": "수술비"
@@ -1365,8 +1375,18 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/neck-lymph-node-dissection-claim-documents",
+    "title": "경부림프절절제술 수술비, 조직검사·동시수술 청구서류",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/orchiectomy-surgery-benefit-pathology-documents",
     "title": "고환절제술 수술비 몇 종? 고환암·외상과 청구서류",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/orchiopexy-undescended-torsion-claim-documents",
+    "title": "고환고정술 수술비, 잠복고환·고환염전 청구서류 구분",
     "category": "수술비"
   },
   {
@@ -1447,6 +1467,11 @@
   {
     "path": "/surgery-benefit/pyeloplasty-upj-obstruction-surgery-insurance",
     "title": "신우성형술 수술비, 신우요관이행부 협착·스텐트 청구서류",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/radical-cystectomy-urinary-diversion-claim-documents",
+    "title": "방광전절제술 수술비, 요로전환술·청구서류 확인",
     "category": "수술비"
   },
   {
