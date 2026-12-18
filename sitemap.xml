@@ -38,7 +38,7 @@
   <url><loc>https://hospital.hbuby.com/cancers/liver-cancer</loc><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/cancers/pancreatic-cancer</loc><priority>0.8</priority></url>
+  <url><loc>https://hospital.hbuby.com/cancers/pancreatic-cancer</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/cancers/thyroid-cancer</loc><priority>0.8</priority></url>
@@ -53,7 +53,7 @@
   <url><loc>https://hospital.hbuby.com/cancers/kidney-cancer</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/cancers/bladder-cancer</loc><priority>0.8</priority></url>
+  <url><loc>https://hospital.hbuby.com/cancers/bladder-cancer</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/checkups/</loc><lastmod>2026-10-07</lastmod><priority>0.9</priority></url>
@@ -143,7 +143,7 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/surgery-classification</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/third-tier-surgery-classification</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/third-tier-surgery-classification</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/standards/</loc><lastmod>2026-11-02</lastmod><priority>0.9</priority></url>
@@ -329,7 +329,7 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/disease-vs-type-surgery-benefit</loc><lastmod>2026-11-02</lastmod><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/cataract-surgery-benefit</loc><lastmod>2026-11-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/cataract-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/surgery-benefit/gallbladder-surgery-benefit</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
@@ -338,7 +338,7 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/hemorrhoid-surgery-benefit</loc><lastmod>2026-11-06</lastmod><priority>0.9</priority></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/thyroid-surgery-benefit</loc><lastmod>2026-10-27</lastmod><priority>0.9</priority></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/thyroid-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/claims/traffic-accident-outpatient-silbi-claim</loc><lastmod>2026-09-19</lastmod><priority>0.9</priority></url>
@@ -509,10 +509,10 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/ureteroscopy</loc><lastmod>2026-12-17</lastmod></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/ercp</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/ercp</loc><lastmod>2026-12-18</lastmod></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/second-tier-surgery-benefit</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/second-tier-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/surgery-benefit/surgery-code-insurance-guide</loc><lastmod>2026-12-17</lastmod></url>
@@ -533,7 +533,7 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/thyroid-nodule-rfa-surgery-benefit</loc><lastmod>2026-10-01</lastmod></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/carpal-tunnel-surgery-benefit</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/carpal-tunnel-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/silbi/septoplasty-with-rhinoplasty-silbi</loc><lastmod>2026-10-01</lastmod></url>
@@ -587,7 +587,7 @@
   <url><loc>https://hospital.hbuby.com/surgery-benefit/glaucoma-surgery-benefit</loc><lastmod>2026-10-29</lastmod></url>
 
 
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/retinal-detachment-surgery-benefit</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/retinal-detachment-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
 
 
   <url><loc>https://hospital.hbuby.com/surgery-benefit/anal-abscess-drainage-benefit</loc><lastmod>2026-11-02</lastmod></url>
@@ -1369,7 +1369,7 @@
 <url><loc>https://hospital.hbuby.com/surgery-benefit/vertebral-compression-fracture-vertebroplasty-claim</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/stye-chalazion-incision-claim-documents</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/hyperhidrosis-sympathetic-surgery-claim</loc><lastmod>2026-10-31</lastmod></url>
-<url><loc>https://hospital.hbuby.com/claims/salivary-stone-surgery-claim-documents</loc><lastmod>2026-10-31</lastmod></url>
+<url><loc>https://hospital.hbuby.com/claims/salivary-stone-surgery-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/cubital-tunnel-ulnar-nerve-surgery-claim</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/dupuytren-fasciectomy-surgery-claim</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://hospital.hbuby.com/claims/cholesteatoma-ear-surgery-claim-documents</loc><lastmod>2026-11-02</lastmod></url>
@@ -1409,7 +1409,7 @@
 <url><loc>https://hospital.hbuby.com/silbi/prostate-mri-cost-claim</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://hospital.hbuby.com/checkups/special-vs-general-occupational-checkup</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://hospital.hbuby.com/checkups/employment-health-checkup-substitute-notice</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://hospital.hbuby.com/surgery-benefit/fourth-tier-surgery-classification</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://hospital.hbuby.com/surgery-benefit/fourth-tier-surgery-classification</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hospital.hbuby.com/surgery-benefit/fifth-tier-surgery-classification</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/brain-aneurysm-clipping-coiling-insurance</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/heart-valve-replacement-tavi-surgery-benefit</loc><lastmod>2026-12-16</lastmod></url>
@@ -1421,4 +1421,9 @@
 <url><loc>https://hospital.hbuby.com/surgery-benefit/radical-prostatectomy-cancer-claim-documents</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/urethral-stricture-urethrotomy-claim-documents</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://hospital.hbuby.com/surgery-benefit/dialysis-av-fistula-surgery-claim-documents</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/pancreatectomy-whipple-distal-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/carotid-endarterectomy-stent-surgery-benefit</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/orchiectomy-surgery-benefit-pathology-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/parotid-tumor-parotidectomy-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://hospital.hbuby.com/surgery-benefit/tur-bt-bladder-tumor-resection-claim-documents</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

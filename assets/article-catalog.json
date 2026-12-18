@@ -1095,8 +1095,13 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/carotid-endarterectomy-stent-surgery-benefit",
+    "title": "경동맥내막절제술 수술비 몇 종? 스텐트와 기록 비교",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/carpal-tunnel-surgery-benefit",
-    "title": "손목터널증후군 수술비, 신경 압박을 푸는 수술은 어떻게 확인할까?",
+    "title": "손목터널증후군 수술비, 감압술·주사와 청구서류 구분",
     "category": "수술비"
   },
   {
@@ -1111,7 +1116,7 @@
   },
   {
     "path": "/surgery-benefit/cataract-surgery-benefit",
-    "title": "백내장 수술비 몇종? 인공수정체삽입술과 약관 분류표 확인",
+    "title": "백내장 수술비 몇 종? 1종 예시·양안 수술과 청구서류",
     "category": "수술비"
   },
   {
@@ -1196,7 +1201,7 @@
   },
   {
     "path": "/surgery-benefit/ercp",
-    "title": "담도 내시경 ERCP 보험 수술비, 검사와 결석 제거는 다를까?",
+    "title": "ERCP 수술비 몇 종? 담관결석 제거·검사와 청구서류",
     "category": "수술비"
   },
   {
@@ -1360,6 +1365,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/orchiectomy-surgery-benefit-pathology-documents",
+    "title": "고환절제술 수술비 몇 종? 고환암·외상과 청구서류",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/osteomyelitis-debridement-sequestrectomy-claim",
     "title": "골수염 수술비 청구서류, 부골제거·변연절제와 금속 제거 구분",
     "category": "수술비"
@@ -1372,6 +1382,16 @@
   {
     "path": "/surgery-benefit/ovarian-cyst-surgery-benefit",
     "title": "난소낭종 복강경 수술비, 낭종 제거와 난소 절제 기록 확인법",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/pancreatectomy-whipple-distal-claim-documents",
+    "title": "췌장절제술 수술비, 휘플·미부절제와 청구서류 비교",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/parotid-tumor-parotidectomy-claim-documents",
+    "title": "이하선종양 수술비 몇 종? 귀밑샘 절제·조직검사 서류",
     "category": "수술비"
   },
   {
@@ -1441,7 +1461,7 @@
   },
   {
     "path": "/surgery-benefit/retinal-detachment-surgery-benefit",
-    "title": "망막박리 유리체절제술 수술비, 공막돌륭술과 구분하기",
+    "title": "망막박리 수술비 몇 종? 유리체절제·재수술 청구서류",
     "category": "수술비"
   },
   {
@@ -1551,7 +1571,7 @@
   },
   {
     "path": "/surgery-benefit/thyroid-surgery-benefit",
-    "title": "갑상선 수술비 몇 종일까? 암·양성결절과 절제술 확인법",
+    "title": "갑상선 수술비 몇 종? 절제술·고주파와 암 수술표 비교",
     "category": "수술비"
   },
   {
@@ -1567,6 +1587,11 @@
   {
     "path": "/surgery-benefit/trigger-finger-release-claim",
     "title": "방아쇠수지 수술비 청구, 활차절개술과 주사치료 기록 구분",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/tur-bt-bladder-tumor-resection-claim-documents",
+    "title": "방광종양 절제술 TURBT 수술비, 내시경·병리결과 청구서류",
     "category": "수술비"
   },
   {
