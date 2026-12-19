@@ -1076,7 +1076,7 @@
   },
   {
     "path": "/surgery-benefit/bph-surgery-benefit",
-    "title": "전립선비대증 수술비 몇 종? 내시경·레이저·결찰술 비교",
+    "title": "전립선비대증 수술비 몇 종? 경요도·레이저·관혈 비교",
     "category": "수술비"
   },
   {
@@ -1210,6 +1210,11 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/esophagectomy-reconstruction-claim-documents",
+    "title": "식도절제술 수술비, 식도 재건·내시경 절제와 청구서류",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/femoral-head-osteonecrosis-core-decompression-claim",
     "title": "대퇴골두 무혈성괴사 수술비, 중심감압술·인공관절 청구서류",
     "category": "수술비"
@@ -1256,12 +1261,17 @@
   },
   {
     "path": "/surgery-benefit/gallbladder-surgery-benefit",
-    "title": "담낭제거수술 몇 종? 복강경 담낭절제술 수술비·청구서류",
+    "title": "담낭절제술 수술비 몇 종? 복강경·ERCP와 청구서류",
     "category": "수술비"
   },
   {
     "path": "/surgery-benefit/ganglion-aspiration-excision-claim",
     "title": "손목 결절종 제거 수술비, 주사 흡인과 절제술 청구서류 차이",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/gastrectomy-subtotal-total-claim-documents",
+    "title": "위절제술 수술비, 위아전절제·전절제와 청구서류",
     "category": "수술비"
   },
   {
@@ -1361,12 +1371,22 @@
   },
   {
     "path": "/surgery-benefit/lumbar-disc",
-    "title": "허리디스크 수술비 몇 종? 관혈·내시경 수술과 청구 기록",
+    "title": "허리디스크 수술비 몇 종? 관혈·내시경·신경차단 구분",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/lung-lobectomy-wedge-resection-claim-documents",
+    "title": "폐엽절제술 수술비, 쐐기·분절절제와 청구서류",
     "category": "수술비"
   },
   {
     "path": "/surgery-benefit/mammotome-surgery-benefit",
-    "title": "맘모톰 수술비 몇 종? 치료 목적·조직검사와 청구서류",
+    "title": "맘모톰 수술비 몇 종? 치료 목적·생검과 60일 조건",
+    "category": "수술비"
+  },
+  {
+    "path": "/surgery-benefit/mastectomy-breast-conserving-claim-documents",
+    "title": "유방절제술 수술비, 전절제·보존수술과 청구서류",
     "category": "수술비"
   },
   {
@@ -1630,8 +1650,13 @@
     "category": "수술비"
   },
   {
+    "path": "/surgery-benefit/ureteral-reimplantation-reflux-claim-documents",
+    "title": "요관재이식술 수술비, 방광요관역류·주입술과 청구서류",
+    "category": "수술비"
+  },
+  {
     "path": "/surgery-benefit/ureteroscopy",
-    "title": "요로결석 수술비 몇 종? 요관경·체외충격파와 반복 치료",
+    "title": "요로결석 수술비 몇 종? 요관경·체외충격파와 청구서류",
     "category": "수술비"
   },
   {
